@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══ PRIMARY SEO ═══ -->
+<title>Cara Menghitung HPP Barang Timbang | PRS</title>
+<meta name="description" content="Panduan menghitung HPP barang timbang di toko retail: konversi gram ke kilogram, contoh angka, dan kesalahan penandaan satuan yang paling sering.">
+<meta name="keywords" content="HPP barang timbang, harga pokok barang kiloan, hitung HPP per kg, barang timbang toko, konversi gram ke kg, avg cost barang timbang, persediaan barang curah">
+<meta name="author" content="PRS – Point of Retail System">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://posretail.id/artikel/cara-menghitung-hpp-barang-timbang.html">
+
+<!-- ═══ OPEN GRAPH ═══ -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://posretail.id/artikel/cara-menghitung-hpp-barang-timbang.html">
+<meta property="og:title" content="Cara Menghitung HPP Barang Timbang di Toko Retail">
+<meta property="og:description" content="Rumus HPP barang timbang, contoh perhitungan, dan jebakan satuan "KG" yang membuat nilai persediaan meleset seribu kali lipat.">
+<meta property="og:image" content="https://posretail.id/assets/og-artikel.jpg">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PRS Retail System">
+<meta property="article:published_time" content="2026-08-18">
+<meta property="article:modified_time" content="2026-08-18">
+<meta property="article:section" content="Akuntansi Retail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HPP Barang Timbang">
+<meta name="twitter:description" content="Rumus HPP barang timbang, contoh perhitungan, dan jebakan satuan "KG" yang membuat nilai persediaan meleset seribu kali lipat.">
+<meta name="twitter:image" content="https://posretail.id/assets/og-artikel.jpg">
+
+<!-- ═══ SCHEMA.ORG ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "HPP Barang Timbang",
+      "url": "https://posretail.id/artikel/cara-menghitung-hpp-barang-timbang.html",
+      "isPartOf": { "@type": "WebSite", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "breadcrumb": { "@id": "#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://posretail.id/" },
+        { "@type": "ListItem", "position": 2, "name": "Artikel Edukasi", "item": "https://posretail.id/artikel.html" },
+        { "@type": "ListItem", "position": 3, "name": "HPP Barang Timbang", "item": "https://posretail.id/artikel/cara-menghitung-hpp-barang-timbang.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Cara Menghitung HPP Barang Timbang di Toko Retail",
+      "description": "Panduan lengkap menghitung HPP (harga pokok penjualan) barang timbang di toko retail: rumus konversi satuan terkecil ke kilogram, contoh perhitungan bernomor, jebakan penandaan satuan, dan cara memeriksa data sendiri.",
+      "author": { "@type": "Organization", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "publisher": { "@type": "Organization", "name": "PRS Retail System", "logo": { "@type": "ImageObject", "url": "https://posretail.id/assets/img/logo_prs.png" } },
+      "datePublished": "2026-08-18",
+      "dateModified": "2026-08-18",
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": "https://posretail.id/artikel/cara-menghitung-hpp-barang-timbang.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu barang timbang dalam sistem retail?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Barang timbang adalah barang yang dijual berdasarkan berat, bukan per unit utuh — misalnya beras curah, gula, buah, daging, dan sayur. Jumlah yang terjual berupa pecahan (0,485 KG), sehingga sistem menyimpan stoknya dalam satuan terkecil berupa bilangan bulat, umumnya gram." }
+        },
+        {
+          "@type": "Question",
+          "name": "Kenapa stok barang timbang disimpan dalam gram, bukan kilogram?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Karena kilogram menghasilkan angka desimal yang harus dibulatkan di setiap transaksi. Sisa pembulatan itu menumpuk dan berubah menjadi selisih stok setelah ribuan transaksi. Menyimpan dalam bilangan bulat gram menghilangkan sumber selisih itu sejak awal." }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menghitung HPP per kilogram dari HPP per gram?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kalikan HPP per gram dengan faktor konversi, yaitu 1.000 untuk kilogram. Konversi ini hanya dipakai saat menampilkan angka dan saat menerjemahkan input; nilai yang tersimpan di kartu stok tetap per gram. Kalau hasil konversi ikut disimpan kembali, konversinya akan terkena dua kali." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah satuan \"KG\" otomatis berarti barang timbang?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Tidak. Ini kesalahan yang paling sering dan paling mahal. Banyak barang yang dijual utuh — per karung, per bal, per jerigen — kadung diberi satuan \"KG\" oleh petugas gudang. Status barang timbang harus ditentukan oleh penanda khusus di master barang, bukan ditebak dari tulisan satuan." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa gejala HPP barang timbang yang salah hitung?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Gejala paling khas: HPP per KG berbeda sekitar seribu kali lipat dari harga beli di faktur, margin tampil mustahil (negatif ratusan persen atau positif ribuan persen), dan nilai persediaan berbeda antara satu menu dengan menu lain. Tidak ada pesan error — inilah yang membuatnya lama tidak ketahuan." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --lime:#c8f53e;--lime-dark:#a8d92e;--purple:#7c3aed;--purple-mid:#9f67f7;--teal:#06b6d4;
+  --bg:#0d0d14;--bg2:#13131f;--bg3:#1a1a2e;
+  --text:#f1f5f9;--text-muted:#94a3b8;--text-dim:#64748b;
+  --border:rgba(255,255,255,0.08);--radius:12px;--radius-lg:20px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.read-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--lime),var(--purple-mid));width:0;z-index:200;transition:width .1s linear}
+.main-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;background:rgba(13,13,20,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.nav-logo img{height:36px;width:auto}
+.nav-logo-text{display:flex;flex-direction:column;line-height:1}
+.nav-logo-text strong{font-size:1rem;font-weight:800;letter-spacing:-.01em}
+.nav-logo-text strong .prs-r{color:#e85d5d}
+.nav-logo-text strong .prs-w{color:#f1f5f9}
+.nav-logo-text span{font-size:.65rem;color:var(--text-dim);font-weight:500;letter-spacing:.5px}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{background:var(--lime);color:#0d0d14;font-size:.82rem;font-weight:700;padding:.55rem 1.25rem;border-radius:8px;text-decoration:none;transition:background .2s,transform .1s}
+.nav-cta:hover{background:var(--lime-dark);transform:translateY(-1px)}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.btn-login{display:inline-flex;align-items:center;gap:.4rem;background:transparent;color:var(--text-muted);font-size:.82rem;font-weight:600;padding:.5rem 1.1rem;border-radius:20px;border:1px solid rgba(255,255,255,.2);text-decoration:none;transition:border-color .2s,color .2s}
+.btn-login:hover{border-color:rgba(255,255,255,.4);color:var(--text)}
+.art-hero{position:relative;padding:8rem 2rem 3rem;max-width:860px;margin:0 auto;text-align:center}
+.art-hero::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:640px;height:420px;background:radial-gradient(ellipse,rgba(6,182,212,.18),transparent 65%);pointer-events:none}
+.art-hero::after{content:'';position:absolute;top:-40px;right:15%;width:340px;height:280px;background:radial-gradient(ellipse,rgba(200,245,62,.10),transparent 70%);pointer-events:none}
+.breadcrumb{display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.78rem;color:var(--text-dim);margin-bottom:1.5rem;position:relative;flex-wrap:wrap}
+.breadcrumb a{color:var(--text-dim);text-decoration:none;transition:color .15s}
+.breadcrumb a:hover{color:var(--lime)}
+.breadcrumb .sep{opacity:.4}
+.art-tagrow{display:flex;justify-content:center;gap:.5rem;margin-bottom:1.2rem;position:relative;flex-wrap:wrap}
+.article-tag{background:rgba(200,245,62,.08);border:1px solid rgba(200,245,62,.2);color:var(--lime);padding:.2rem .7rem;border-radius:20px;font-weight:700;font-size:.68rem}
+.article-tag.t{background:rgba(6,182,212,.1);border-color:rgba(6,182,212,.3);color:#22d3ee}
+.art-hero h1{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;line-height:1.18;margin-bottom:1.1rem;position:relative}
+.art-hero h1 .accent{background:linear-gradient(90deg,var(--lime),#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.art-hero .desc{font-size:1rem;color:var(--text-muted);line-height:1.85;max-width:640px;margin:0 auto;position:relative}
+.art-meta{display:flex;justify-content:center;gap:1.4rem;margin-top:1.4rem;font-size:.75rem;color:var(--text-dim);position:relative;flex-wrap:wrap}
+.art-meta b{color:var(--text-muted);font-weight:600}
+.toc{max-width:860px;margin:1.6rem auto 0;padding:0 2rem;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.toc a{font-size:.74rem;font-weight:600;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);background:var(--bg2);padding:.4rem .85rem;border-radius:20px;transition:all .15s}
+.toc a:hover{color:var(--lime);border-color:rgba(200,245,62,.35);transform:translateY(-1px)}
+.art-body{max-width:860px;margin:2.5rem auto 0;padding:0 2rem}
+.art-section{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-bottom:1.75rem;scroll-margin-top:90px;transition:border-color .3s}
+.art-section:hover{border-color:rgba(200,245,62,.15)}
+.art-section h2{font-size:1.45rem;font-weight:800;line-height:1.3;margin-bottom:1rem}
+.art-section h2 .accent{color:var(--lime)}
+.art-section h3{font-size:1.05rem;font-weight:800;color:var(--text);margin:1.6rem 0 .55rem}
+.art-section p{font-size:.92rem;color:var(--text-muted);line-height:1.9;margin-bottom:.8rem}
+.art-section strong{color:var(--text);font-weight:700}
+.art-section a{color:var(--lime);text-decoration:none}
+.art-section a:hover{text-decoration:underline}
+
+/* VS panel */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.vs-card{border-radius:var(--radius-lg);padding:1.6rem;border:1px solid var(--border)}
+.vs-card.fifo{background:linear-gradient(160deg,rgba(6,182,212,.12),rgba(255,255,255,.02))}
+.vs-card.mac{background:linear-gradient(160deg,rgba(200,245,62,.10),rgba(255,255,255,.02))}
+.vs-card .vs-name{font-size:1.05rem;font-weight:800;margin-bottom:.2rem}
+.vs-card.fifo .vs-name{color:#22d3ee}
+.vs-card.mac .vs-name{color:var(--lime)}
+.vs-card .vs-sub{font-size:.72rem;color:var(--text-dim);margin-bottom:.8rem}
+.vs-card ul{list-style:none}
+.vs-card li{font-size:.82rem;color:var(--text-muted);padding:.3rem 0 .3rem 1.3rem;position:relative;line-height:1.6}
+.vs-card li::before{content:'▸';position:absolute;left:.2rem;color:var(--text-dim)}
+.vs-badge{position:relative;text-align:center;margin:-.4rem 0}
+.vs-badge span{display:inline-block;background:var(--bg3);border:1px solid var(--border);color:var(--text-dim);font-weight:800;font-size:.72rem;padding:.3rem .8rem;border-radius:20px;letter-spacing:2px}
+
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid var(--border);border-radius:var(--radius)}
+.calc-table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:560px}
+.calc-table th{text-align:left;padding:.7rem .85rem;background:rgba(6,182,212,.10);border-bottom:1px solid var(--border);color:var(--text);font-size:.72rem;text-transform:uppercase;letter-spacing:.5px;font-weight:800}
+.calc-table td{padding:.65rem .85rem;border-bottom:1px solid rgba(255,255,255,.04);color:var(--text-muted)}
+.calc-table tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+.calc-table tr:hover td{background:rgba(200,245,62,.04)}
+.calc-table td.label{color:var(--text);font-weight:600}
+.calc-table td.val{color:var(--lime);font-weight:700;text-align:right}
+.calc-table td.val2{color:#22d3ee;font-weight:700;text-align:right}
+.ok{color:var(--lime);font-weight:800}
+.mid{color:#22d3ee;font-weight:800}
+
+.formula{background:var(--bg3);border:1px solid rgba(200,245,62,.2);border-radius:var(--radius);padding:1.1rem 1.4rem;margin:1.1rem 0;text-align:center}
+.formula .f-label{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);font-weight:800;margin-bottom:.4rem}
+.formula .f-body{font-size:.95rem;font-weight:800;color:var(--lime)}
+
+.info-box{background:rgba(200,245,62,.05);border:1px solid rgba(200,245,62,.15);border-left:4px solid var(--lime);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+.info-box.purple{background:rgba(124,58,237,.08);border-color:rgba(124,58,237,.2);border-left-color:var(--purple-mid)}
+.info-box.blue{background:rgba(6,182,212,.07);border-color:rgba(6,182,212,.2);border-left-color:#22d3ee}
+.info-box-title{font-size:.8rem;font-weight:800;color:var(--lime);margin-bottom:.4rem}
+.info-box.purple .info-box-title{color:var(--purple-mid)}
+.info-box.blue .info-box-title{color:#22d3ee}
+.info-box p{font-size:.85rem;color:var(--text-muted);margin-bottom:.3rem}
+.info-box p:last-child{margin-bottom:0}
+
+.verdict{background:linear-gradient(135deg,rgba(200,245,62,.08),rgba(124,58,237,.08));border:1px solid rgba(200,245,62,.25);border-radius:var(--radius-lg);padding:1.6rem;margin:1.3rem 0}
+.verdict .v-title{font-size:.72rem;text-transform:uppercase;letter-spacing:2px;font-weight:800;color:var(--lime);margin-bottom:.5rem}
+.verdict p{font-size:.92rem;color:var(--text);line-height:1.85;margin:0}
+
+.faq{margin-top:.6rem}
+.faq details{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:rgba(200,245,62,.3)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;font-size:.9rem;font-weight:700;color:var(--text)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.2rem;font-weight:400;color:var(--lime);transition:transform .2s;flex-shrink:0}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-a{padding:0 1.25rem 1.1rem;font-size:.86rem;color:var(--text-muted);line-height:1.85}
+
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.rel-card{display:block;background:linear-gradient(160deg,rgba(124,58,237,.1),rgba(255,255,255,.02));border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;text-decoration:none;transition:transform .2s,border-color .2s}
+.rel-card:hover{transform:translateY(-3px);border-color:rgba(200,245,62,.35)}
+.rel-card .rc-tag{font-size:.62rem;font-weight:800;color:var(--purple-mid);text-transform:uppercase;letter-spacing:1px}
+.rel-card .rc-title{font-size:.88rem;font-weight:800;color:var(--text);margin:.35rem 0 .3rem;line-height:1.4}
+.rel-card .rc-more{font-size:.74rem;color:var(--lime);font-weight:700}
+
+.article-cta{margin-top:1.5rem;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(124,58,237,.16),rgba(200,245,62,.06));border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center}
+.article-cta h3{font-size:1.15rem;font-weight:800;margin-bottom:.4rem}
+.article-cta p{font-size:.88rem;color:var(--text-muted);margin-bottom:1rem}
+.btn-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--lime);color:#0d0d14;font-size:.88rem;font-weight:800;padding:.75rem 1.6rem;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;box-shadow:0 8px 24px rgba(200,245,62,.25)}
+.btn-cta:hover{background:var(--lime-dark);transform:translateY(-2px)}
+
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.75rem;color:var(--text-dim);margin-top:2.5rem}
+
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(25px);transition:opacity .6s ease,transform .6s ease}
+  .revealed{opacity:1;transform:none}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .main-nav{padding:.9rem 1.25rem}
+  .art-hero{padding:7rem 1.25rem 2rem}
+  .art-body{padding:0 1.25rem}
+  .art-section{padding:1.5rem}
+  .vs-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="pita-gangguan" style="position:relative;z-index:2147483000;background:#8a1c12;color:#fff;font:600 14px/1.45 system-ui,Segoe UI,Arial,sans-serif;text-align:center;padding:9px 14px">Sedang ada gangguan pada layanan aplikasi. <a href="https://status.posretailsystem.com" style="color:#fff;text-decoration:underline">Lihat info terbaru</a></div>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="main-nav" role="navigation" aria-label="Navigasi utama">
+  <div style="display:flex;align-items:center;gap:1rem">
+    <a href="/" class="nav-logo" aria-label="PRS Retail System - Beranda">
+      <img src="/assets/img/logo_prs.png" alt="Logo PRS Retail System" width="36" height="36" loading="eager">
+      <div class="nav-logo-text">
+        <strong><span class="prs-r">PRS</span><span class="prs-w">RETAIL</span></strong>
+        <span>Your Chain Store System</span>
+      </div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="/fitur.html">Fitur</a></li>
+    <li><a href="/#produk">Produk</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/artikel.html" style="color:var(--lime)">Artikel</a></li>
+    <li><a href="/#kontak">Kontak</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/aplikasi-tidak-tersedia.html" class="btn-login">&#x2386; Masuk Aplikasi</a>
+    <a href="/#kontak" class="nav-cta">Coba Gratis</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header class="art-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Beranda</a><span class="sep">›</span><a href="/artikel.html">Artikel Edukasi</a><span class="sep">›</span><span aria-current="page" style="color:var(--lime)">HPP Barang Timbang</span>
+  </nav>
+  <div class="art-tagrow">
+    <span class="article-tag">Akuntansi Retail</span>
+    <span class="article-tag t">Barang Timbang</span>
+  </div>
+  <h1>Cara Menghitung <span class="accent">HPP Barang Timbang</span> di Toko Retail</h1>
+  <p class="desc">Beras, gula curah, buah, daging, sayur, cat oplosan — barang yang dijual per berat punya satu jebakan yang tidak dimiliki barang satuan: sistem menyimpannya dalam satuan terkecil, tetapi kasir dan pembeli bicara dalam kilogram. Kalau kedua dunia itu tidak dijembatani dengan benar, nilai persediaan bisa meleset seribu kali lipat tanpa satu pun pesan error muncul.</p>
+  <div class="art-meta">
+    <span>Diperbarui: <b>18 Agustus 2026</b></span>
+    <span>Waktu baca: <b>7 menit</b></span>
+    <span>Oleh: <b>Tim PRS Retail System</b></span>
+  </div>
+</header>
+
+<!-- TOC -->
+<nav class="toc" aria-label="Daftar isi">
+  <a href="#beda">Kenapa Beda</a>
+  <a href="#rumus">Rumusnya</a>
+  <a href="#contoh">Contoh Angka</a>
+  <a href="#jebakan">Jebakan Utama</a>
+  <a href="#periksa">Cara Memeriksa</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<main class="art-body">
+
+<section class="art-section reveal" id="ringkas">
+  <div class="info-box blue">
+    <div class="info-box-title">Jawaban singkat</div>
+    <p>HPP barang timbang dihitung <strong>per satuan terkecil yang dipakai sistem</strong> — umumnya per gram — lalu dikalikan faktor konversi ketika ditampilkan per kilogram. Rumusnya sendiri sederhana. Yang paling sering salah bukan rumusnya, melainkan <strong>penandaan barangnya</strong>: item yang satuannya kadung ditulis "KG" tetapi tidak ditandai sebagai barang timbang akan diperlakukan sebagai barang satuan utuh. Akibatnya nilai satu baris transaksi bisa tercatat seribu kali lebih kecil (atau lebih besar) dari yang sebenarnya.</p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="beda">
+  <h2>Kenapa Barang Timbang <span class="accent">Tidak Bisa Disamakan</span> dengan Barang Satuan?</h2>
+  <p>Barang satuan itu mudah: satu botol kecap adalah satu unit, dan HPP-nya adalah harga beli per botol. Tidak ada yang perlu dikonversi.</p>
+  <p>Barang timbang berbeda karena <strong>jumlah yang terjual hampir tidak pernah bulat</strong>. Pembeli meminta "setengah kilo", timbangan mengirim angka 0,485 kg, dan sistem harus memotong stok sebesar itu — bukan satu unit. Karena pecahan desimal rawan pembulatan yang menumpuk, sistem retail yang baik menyimpan stok barang timbang dalam <strong>satuan terkecil berupa bilangan bulat</strong>, biasanya gram.</p>
+  <p>Konsekuensinya ada dua dunia yang harus dijembatani:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Dunia</th><th>Satuan</th><th>Contoh</th></tr></thead>
+    <tbody>
+      <tr><td class="label">Yang disimpan sistem</td><td>Satuan terkecil (gram)</td><td>485 gram</td></tr>
+      <tr><td class="label">Yang dilihat orang</td><td>Kilogram</td><td>0,485 KG</td></tr>
+      <tr><td class="label">Yang menjembatani</td><td>Faktor konversi</td><td>1 KG = 1.000 gram</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Selama faktor konversi diterapkan konsisten di <em>semua</em> arah — penerimaan barang, penjualan, koreksi stok, opname, dan laporan — angkanya akan nyambung. Begitu ada satu jalur yang lupa mengonversi, di situlah selisih lahir.</p>
+</section>
+
+<section class="art-section reveal" id="rumus">
+  <h2>Apa Rumus <span class="accent">HPP Barang Timbang</span>?</h2>
+  <p>HPP barang timbang memakai prinsip yang sama dengan barang biasa (rata-rata tertimbang / Moving Average Cost), hanya saja basisnya satuan terkecil:</p>
+  <div class="formula">
+    <div class="f-label">Rumus HPP per satuan terkecil</div>
+    <div class="f-body">HPP per gram = (Nilai Stok Lama + Nilai Barang Masuk) ÷ (Gram Lama + Gram Masuk)</div>
+  </div>
+  <p>Lalu untuk ditampilkan dalam satuan jual:</p>
+  <div class="formula">
+    <div class="f-label">Rumus tampilan per kilogram</div>
+    <div class="f-body">HPP per KG = HPP per gram × 1.000</div>
+  </div>
+  <div class="info-box blue">
+    <div class="info-box-title">Yang sering terbalik</div>
+    <p>Konversi hanya dipakai untuk <strong>menampilkan</strong> dan untuk <strong>menerjemahkan input</strong>. Nilai yang disimpan di kartu stok tetap per satuan terkecil. Kalau angka hasil konversi ikut disimpan kembali sebagai HPP dasar, konversinya akan terkena dua kali pada transaksi berikutnya — dan nilainya meledak seribu kali lipat.</p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="contoh">
+  <h2>Contoh Perhitungan <span class="accent">dengan Angka</span></h2>
+  <p>Angka di bawah ini adalah <strong>contoh ilustrasi</strong> untuk memperjelas alur, bukan data harga pasar.</p>
+  <p>Toko menerima gula pasir curah dua kali:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Tanggal</th><th>Transaksi</th><th>Berat</th><th>Nilai</th></tr></thead>
+    <tbody>
+      <tr><td>1 Agu</td><td class="label">Saldo awal</td><td>50 KG = 50.000 gram</td><td>Rp 700.000</td></tr>
+      <tr><td>9 Agu</td><td class="label">Penerimaan</td><td>25 KG = 25.000 gram</td><td>Rp 375.000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>HPP dihitung ulang saat barang masuk tanggal 9 Agustus:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">Total nilai</td><td>700.000 + 375.000</td><td class="val">Rp 1.075.000</td></tr>
+      <tr><td class="label">Total berat</td><td>50.000 + 25.000</td><td class="val">75.000 gram</td></tr>
+      <tr><td class="label">HPP per gram</td><td>1.075.000 ÷ 75.000</td><td class="val">Rp 14,3333</td></tr>
+      <tr><td class="label">HPP per KG (tampilan)</td><td>14,3333 × 1.000</td><td class="val">Rp 14.333</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>Saat terjadi penjualan</h3>
+  <p>Pembeli mengambil gula seberat 0,485 KG. Timbangan mengirim <strong>485 gram</strong>:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">Stok berkurang</td><td>485 gram</td><td class="val2">74.515 gram tersisa</td></tr>
+      <tr><td class="label">HPP baris penjualan</td><td>485 × 14,3333</td><td class="val2">Rp 6.952</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Perhatikan bahwa HPP <em>per gram</em> tidak berubah karena penjualan. Rata-rata tertimbang hanya dihitung ulang ketika ada barang <strong>masuk</strong>, bukan keluar.</p>
+</section>
+
+<section class="art-section reveal" id="jebakan">
+  <h2>Kesalahan Apa yang <span class="accent">Paling Sering Terjadi</span>?</h2>
+  <p>Dari pengalaman menangani data toko, kesalahan terbesar hampir tidak pernah ada di rumus. Kesalahan terbesar ada di <strong>penentuan mana yang barang timbang dan mana yang bukan</strong>.</p>
+  <h3>1. Menebak dari tulisan satuan</h3>
+  <p>Godaan terbesarnya adalah membuat sistem berpikir: <em>"kalau satuannya tertulis KG, berarti barang timbang."</em> Kelihatannya masuk akal, tetapi di data toko yang sudah berjalan bertahun-tahun, kolom satuan diisi manusia dan isinya bermacam-macam. Barang yang dijual per karung, per bal, atau per jerigen sering kadung diberi satuan "KG" karena itulah cara orang gudang menyebutnya — padahal barangnya dijual utuh, bukan ditimbang.</p>
+  <div class="info-box">
+    <div class="info-box-title">Akibatnya seperti apa</div>
+    <p>Bayangkan satu item dijual 5 unit seharga Rp 40.000 per unit — nilai sebenarnya Rp 200.000. Kalau item itu salah divonis sebagai barang timbang, sistem membaca "5" sebagai 5 gram, membaginya dengan 1.000, dan mencatat nilainya <strong>Rp 200</strong>. Persediaan dan hutang tercatat kurang Rp 199.800 — dan tidak ada satu pun pesan error, karena secara matematis semuanya "benar".</p>
+  </div>
+  <p><strong>Aturannya:</strong> status barang timbang harus ditentukan oleh <strong>satu penanda khusus</strong> di master barang, dan hanya itu. Tulisan satuan adalah label untuk dibaca manusia, bukan sumber kebenaran untuk dihitung mesin.</p>
+  <h3>2. Konversi ganda</h3>
+  <p>Terjadi ketika satu jalur (misalnya penerimaan barang) sudah mengonversi ke gram, lalu jalur berikutnya (misalnya laporan) mengonversi lagi. Gejalanya: nilai stok yang kelihatan wajar di satu menu, tapi seribu kali lipat di menu lain.</p>
+  <h3>3. Pembulatan yang menumpuk</h3>
+  <p>Menyimpan stok dalam kilogram desimal terlihat lebih "alami", tetapi setiap transaksi membulatkan sedikit. Setelah ribuan transaksi, sisa pembulatan itu menjadi selisih stok yang nyata. Menyimpan dalam bilangan bulat gram menghilangkan masalah ini sejak akar.</p>
+</section>
+
+<section class="art-section reveal" id="periksa">
+  <h2>Bagaimana Cara <span class="accent">Memeriksa Data Sendiri</span>?</h2>
+  <p>Empat pemeriksaan berikut bisa dilakukan tanpa alat khusus, cukup dari laporan yang sudah ada:</p>
+  <ol>
+    <li><strong>Cari item bersatuan "KG" yang tidak ditandai barang timbang.</strong> Setiap baris yang muncul adalah calon salah hitung. Pada praktiknya di sinilah sebagian besar masalah bersembunyi.</li>
+    <li><strong>Bandingkan HPP per KG dengan harga beli di faktur terakhir.</strong> Keduanya seharusnya berdekatan. Kalau berbeda sekitar seribu kali, hampir pasti masalah konversi.</li>
+    <li><strong>Periksa margin yang mustahil.</strong> Margin negatif ratusan persen atau positif ribuan persen pada barang timbang hampir selalu berarti satuan yang tertukar, bukan harga jual yang salah.</li>
+    <li><strong>Cocokkan berat fisik dengan kartu stok.</strong> Timbang ulang satu item bervolume tinggi, lalu bandingkan dengan saldo sistem pada tanggal yang sama.</li>
+  </ol>
+  <div class="verdict">
+    <div class="v-title">⚡ Kesimpulan Praktis</div>
+    <p>Rumus HPP barang timbang tidak sulit. Yang menentukan benar-tidaknya angka Anda adalah <strong>kebersihan penandaan barang</strong> dan <strong>konsistensi konversi di semua jalur transaksi</strong>. Sistem yang menebak status barang timbang dari tulisan satuan akan salah, dan salahnya jenis yang tidak pernah berteriak — hanya diam-diam menggerus nilai persediaan Anda.</p>
+  </div>
+  <div class="article-cta">
+    <h3>Ingin memastikan HPP barang timbang di toko Anda sudah benar?</h3>
+    <p>PRS Retail System memisahkan penanda barang timbang dari tulisan satuan, menyimpan stok dalam satuan terkecil, dan memakai satu sumber HPP yang sama untuk semua menu — dari kartu stok sampai laporan laba rugi. Demo gratis dengan data skenario toko Anda sendiri.</p>
+    <a href="/#kontak" class="btn-cta">Jadwalkan Demo Gratis →</a>
+  </div>
+</section>
+
+<section class="art-section reveal" id="faq">
+  <h2>Pertanyaan yang <span class="accent">Sering Diajukan</span></h2>
+  <div class="faq">
+    <details>
+      <summary>Apa itu barang timbang dalam sistem retail?</summary>
+      <div class="faq-a">Barang timbang adalah barang yang dijual berdasarkan berat, bukan per unit utuh — misalnya beras curah, gula, buah, daging, dan sayur. Jumlah yang terjual berupa pecahan (0,485 KG), sehingga sistem menyimpan stoknya dalam satuan terkecil berupa bilangan bulat, umumnya gram.</div>
+    </details>
+    <details>
+      <summary>Kenapa stok barang timbang disimpan dalam gram, bukan kilogram?</summary>
+      <div class="faq-a">Karena kilogram menghasilkan angka desimal yang harus dibulatkan di setiap transaksi. Sisa pembulatan itu menumpuk dan berubah menjadi selisih stok setelah ribuan transaksi. Menyimpan dalam bilangan bulat gram menghilangkan sumber selisih itu sejak awal.</div>
+    </details>
+    <details>
+      <summary>Bagaimana cara menghitung HPP per kilogram dari HPP per gram?</summary>
+      <div class="faq-a">Kalikan HPP per gram dengan faktor konversi, yaitu 1.000 untuk kilogram. Konversi ini hanya dipakai saat menampilkan angka dan saat menerjemahkan input; nilai yang tersimpan di kartu stok tetap per gram. Kalau hasil konversi ikut disimpan kembali, konversinya akan terkena dua kali.</div>
+    </details>
+    <details>
+      <summary>Apakah satuan "KG" otomatis berarti barang timbang?</summary>
+      <div class="faq-a">Tidak. Ini kesalahan yang paling sering dan paling mahal. Banyak barang yang dijual utuh — per karung, per bal, per jerigen — kadung diberi satuan "KG" oleh petugas gudang. Status barang timbang harus ditentukan oleh penanda khusus di master barang, bukan ditebak dari tulisan satuan.</div>
+    </details>
+    <details>
+      <summary>Apa gejala HPP barang timbang yang salah hitung?</summary>
+      <div class="faq-a">Gejala paling khas: HPP per KG berbeda sekitar seribu kali lipat dari harga beli di faktur, margin tampil mustahil (negatif ratusan persen atau positif ribuan persen), dan nilai persediaan berbeda antara satu menu dengan menu lain. Tidak ada pesan error — inilah yang membuatnya lama tidak ketahuan.</div>
+    </details>
+  </div>
+</section>
+
+<section class="art-section reveal">
+  <h2>Artikel <span class="accent">Terkait</span></h2>
+  <div class="related">
+    <a class="rel-card" href="/artikel/fifo-vs-moving-average.html"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">FIFO vs Moving Average: Metode HPP Mana yang Tepat?</div><span class="rc-more">Baca artikel &rarr;</span></a>
+    <a class="rel-card" href="/artikel/margin-vs-markup-toko-retail.html"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">Margin vs Markup: Beda Rumus, Beda Harga Jual</div><span class="rc-more">Baca artikel &rarr;</span></a>
+    <a class="rel-card" href="/artikel/cara-mengatasi-selisih-stok.html"><span class="rc-tag">Operasional Toko</span><div class="rc-title">Selisih Stok Terus? Ini 7 Penyebab &amp; Solusinya</div><span class="rc-more">Baca artikel &rarr;</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 PRS Retail System — CV. POS RETAIL SOLUSINDO. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('readProgress');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,p=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+    bar.style.width=p+'%';
+  },{passive:true});
+})();
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var io=new IntersectionObserver(function(ee){ee.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');io.unobserve(e.target)}})},{threshold:0.05});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>

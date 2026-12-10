@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Memasang PRS MiniPos di HP Android</title>
+<meta name="description" content="Panduan memasang aplikasi kasir PRS MiniPos di HP Android dari Google Play, termasuk bila HP Anda dulu memasangnya dari berkas APK.">
+<link rel="canonical" href="https://posretail.id/minipos-pasang.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14181A">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cara memasang PRS MiniPos">
+<meta property="og:description" content="Langkah memasang aplikasi kasir PRS MiniPos dari Google Play.">
+<meta property="og:url" content="https://posretail.id/minipos-pasang.html">
+<meta property="og:image" content="https://posretail.id/img/minipos/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--gelap:#14181A; --krim:#FBFAF6; --krim2:#F4F3EE; --hijau:#CBEE4F;
+      --teks:#454C41; --redup:#767E72; --garis:#D8D5CC; --oranye:#B4791F;}
+*{box-sizing:border-box}
+body{margin:0; background:var(--krim); color:var(--teks);
+     font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+     font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;}
+img{max-width:100%; height:auto; display:block}
+a{color:#2A45C4}
+.bungkus{max-width:780px; margin:0 auto; padding:0 22px}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace; letter-spacing:.02em}
+h1,h2,h3{color:var(--gelap); line-height:1.2; font-weight:800; letter-spacing:-.02em; margin:0 0 .5em}
+h1{font-size:clamp(29px,5.2vw,44px)}
+h2{font-size:clamp(21px,3vw,28px); margin-top:2em}
+p,li{margin:0 0 1em}
+
+header{background:var(--gelap); color:#DCE0D8; padding:20px 0}
+header .bungkus{display:flex; align-items:center; justify-content:space-between; gap:16px}
+.merek{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; color:var(--krim); font-size:17px}
+.merek .titik{width:11px; height:11px; border-radius:3px; background:var(--hijau)}
+header a.balik{color:#A8B0A4; text-decoration:none; font-size:14.5px; font-weight:600}
+header a.balik:hover{color:var(--hijau)}
+
+.judul{background:var(--gelap); color:#A8B0A4; padding:0 0 clamp(36px,6vw,64px)}
+.judul h1{color:var(--krim)}
+.judul p{margin:0; font-size:16.5px; max-width:600px}
+
+main{padding:clamp(36px,6vw,64px) 0 90px}
+
+.tombol{display:inline-flex; align-items:center; gap:10px; text-decoration:none;
+  background:var(--hijau); color:var(--gelap); font-weight:700; font-size:16px;
+  padding:15px 26px; border-radius:999px; border:1px solid var(--hijau)}
+.tombol small{display:block; font-weight:500; font-size:12px; opacity:.72}
+
+ol.langkah{counter-reset:l; list-style:none; padding:0; margin:1.4em 0}
+ol.langkah li{counter-increment:l; position:relative; padding-left:52px; margin-bottom:20px}
+ol.langkah li::before{content:counter(l); position:absolute; left:0; top:0;
+  width:34px; height:34px; border-radius:11px; background:var(--gelap); color:var(--hijau);
+  display:grid; place-items:center; font-weight:700; font-size:15px}
+ol.langkah b{color:var(--gelap)}
+
+.kotak{border-radius:18px; padding:22px 24px; margin:1.6em 0; border:1px solid var(--garis); background:var(--krim2)}
+.kotak.perhatian{background:#FDF6E7; border-color:#E7D5A8}
+.kotak.perhatian h3{color:var(--oranye); margin-top:0; font-size:19px}
+.kotak p:last-child{margin-bottom:0}
+.layar{font-family:'IBM Plex Mono',monospace; font-size:14.5px; background:var(--gelap);
+  color:#DCE0D8; padding:14px 16px; border-radius:12px; margin:0 0 1em}
+.layar b{color:var(--hijau); font-weight:600}
+
+footer{background:var(--gelap); color:#79806F; padding:40px 0; font-size:14.5px}
+footer a{color:#B9C0B4; text-decoration:none}
+footer a:hover{color:var(--hijau)}
+
+.lencana{display:inline-flex; align-items:center; gap:13px; text-decoration:none;
+  background:var(--hijau); color:var(--gelap); border:1px solid var(--hijau);
+  padding:12px 24px 12px 18px; border-radius:16px; line-height:1.15;
+  box-shadow:0 8px 22px rgba(203,238,79,.22); transition:transform .13s ease}
+.lencana:hover{transform:translateY(-2px)}
+.gp-lencana{display:inline-block; line-height:0; border-radius:10px; transition:transform .15s}
+.gp-lencana img{display:block; height:64px; width:auto}
+.gp-lencana:hover{transform:translateY(-2px)}
+.lencana .baris1{display:block; font-size:11.5px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; opacity:.72}
+.lencana .baris2{display:block; font-size:19px; font-weight:800}
+.lencana .baris3{display:block; font-size:11.5px; font-weight:600; opacity:.66; margin-top:2px}
+</style>
+</head>
+<body>
+<div id="pita-gangguan" style="position:relative;z-index:2147483000;background:#8a1c12;color:#fff;font:600 14px/1.45 system-ui,Segoe UI,Arial,sans-serif;text-align:center;padding:9px 14px">Sedang ada gangguan pada layanan aplikasi. <a href="https://status.posretailsystem.com" style="color:#fff;text-decoration:underline">Lihat info terbaru</a></div>
+
+<header>
+  <div class="bungkus">
+    <a class="merek" href="/minipos.html"><span class="titik"></span> PRS <span style="color:#767E72;font-weight:600">MiniPos</span></a>
+    <a class="balik" href="/minipos.html">← Kembali ke halaman aplikasi</a>
+  </div>
+</header>
+
+<div class="judul">
+  <div class="bungkus">
+    <h1>Cara memasang PRS MiniPos</h1>
+    <p>Sekitar dua menit. Yang Anda butuhkan hanya HP Android 7.0 ke atas dan sambungan
+      internet untuk memasang dari Google Play.</p>
+  </div>
+</div>
+
+<main>
+<div class="bungkus">
+
+<ol class="langkah">
+  <li><b>Buka Google Play.</b> Ketuk tombol di bawah, atau cari <b>PRS MiniPos</b> di aplikasi
+    Google Play.
+    <p style="margin-top:12px">
+      <a class="gp-lencana" href="https://play.google.com/store/apps/details?id=com.prs.posmini"><img src="/img/google-play-badge-id.png" width="646" height="250" alt="Dapatkan di Google Play — PRS MiniPos"></a>
+    </p>
+  </li>
+  <li><b>Ketuk Pasang</b> dan tunggu sampai selesai. Sebaiknya memakai WiFi kalau kuota Anda
+    terbatas.</li>
+  <li><b>Daftarkan warung Anda</b> — nama, tempat, dan nomor HP. Setelah itu masukkan barang
+    jualan beserta harganya, dan aplikasinya siap dipakai melayani pembeli.</li>
+</ol>
+
+<h2>Kalau sebelumnya dipasang dari berkas APK</h2>
+
+<p>PRS MiniPos kini hanya diedarkan dan diperbarui lewat Google Play. Kalau HP Anda dulu memasang
+PRS MiniPos dari berkas yang diunduh di situs ini, dan Google Play menolak memasang karena
+aplikasi lama masih ada, <strong>copot dulu aplikasi yang lama</strong>, lalu pasang dari Google
+Play. Sebelum mencopot, pastikan semua penjualan sudah terkirim ke server.</p>
+
+<h2>Kalau Google Play tidak menemukan aplikasinya</h2>
+
+<p>Pastikan HP memakai Android 7.0 ke atas dan akun Google di HP sudah masuk. Kalau masih
+tidak ketemu, kirim pesan ke <a href="mailto:admin@posretailsystem.com">admin@posretailsystem.com</a>
+dengan menyebut merek dan tipe HP Anda.</p>
+
+<h2>Yang perlu diketahui setelah terpasang</h2>
+<p>Aplikasinya <strong>gratis 30 hari penuh</strong>, tanpa kartu kredit. Semua isinya bisa
+dipakai selama masa itu — kasir, stok, kasbon, biaya, dan laporan laba.</p>
+<p>Pembayaran QRIS masuk <strong>langsung ke rekening warung Anda sendiri</strong>. Kami tidak
+menampung uang pembeli dan tidak mengambil potongan dari penjualan Anda. Selengkapnya ada di
+<a href="/minipos-privasi.html">kebijakan privasi</a>.</p>
+
+<p style="margin-top:2em">
+  <a class="tombol" href="/minipos.html">Lihat semua isi aplikasinya</a>
+</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="bungkus">
+    <div style="color:#DCE0D8;font-weight:800;margin-bottom:6px">CV. Pos Retail Solusindo</div>
+    <div><a href="/minipos.html">PRS MiniPos</a> · <a href="/unduh.html">Unduh aplikasi PRS</a> · <a href="/minipos-privasi.html">Kebijakan privasi</a>
+      · <a href="/">posretail.id</a>
+      · <a href="mailto:admin@posretailsystem.com">admin@posretailsystem.com</a></div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Cara memasang PRS MiniPos di HP Android",
+  "description": "Langkah memasang aplikasi kasir PRS MiniPos dari Google Play.",
+  "inLanguage": "id-ID",
+  "totalTime": "PT2M",
+  "step": [
+    {"@type": "HowToStep", "name": "Buka Google Play", "text": "Ketuk tombol Google Play di halaman ini, atau cari PRS MiniPos di aplikasi Google Play."},
+    {"@type": "HowToStep", "name": "Pasang aplikasinya", "text": "Ketuk Pasang dan tunggu sampai selesai."},
+    {"@type": "HowToStep", "name": "Daftarkan warung", "text": "Isi nama warung, tempat, dan nomor HP, lalu masukkan barang jualan beserta harganya."}
+  ]
+}
+</script>
+</body>
+</html>

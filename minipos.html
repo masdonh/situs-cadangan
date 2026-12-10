@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRS MiniPos — Aplikasi Kasir Warung Kecil, Gratis 30 Hari</title>
+<meta name="description" content="Aplikasi kasir untuk warung, kedai, dan lapak kecil. Catat jualan, utang pelanggan, dan pengeluaran dalam satu HP Android. Tahu untung hari ini tanpa menghitung ulang buku tulis. Gratis 30 hari, lalu Rp 50.000 per bulan.">
+<link rel="canonical" href="https://posretail.id/minipos.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14181A">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PRS — Point of Retail System">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="PRS MiniPos — kasir untuk warung kecil">
+<meta property="og:description" content="Catat jualan, utang pelanggan, dan pengeluaran dalam satu HP. Tahu untung hari ini tanpa menghitung ulang buku tulis. Gratis 30 hari.">
+<meta property="og:url" content="https://posretail.id/minipos.html">
+<meta property="og:image" content="https://posretail.id/img/minipos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PRS MiniPos — kasir untuk warung kecil">
+<meta name="twitter:description" content="Catat jualan, utang, dan pengeluaran dalam satu HP. Gratis 30 hari.">
+<meta name="twitter:image" content="https://posretail.id/img/minipos/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gelap:#14181A; --gelap2:#1D2325; --krim:#FBFAF6; --krim2:#F4F3EE;
+  --hijau:#CBEE4F; --teks:#454C41; --redup:#767E72; --garis:#D8D5CC;
+  --merah:#D62839; --biru:#2A45C4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--krim); color:var(--teks);
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+/* height:auto WAJIB. Gambarnya punya atribut width/height (supaya tata letak tidak
+   melompat saat memuat); tanpa height:auto, peramban memakai tinggi asli 1794 piksel dan
+   layar HP-nya menjulur sampai mendorong seluruh teks keluar dari layar. */
+img{max-width:100%; height:auto; display:block}
+a{color:inherit}
+.bungkus{max-width:1120px; margin:0 auto; padding:0 22px}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace; letter-spacing:.02em}
+
+h1,h2,h3{color:var(--gelap); line-height:1.15; margin:0 0 .5em; font-weight:800; letter-spacing:-.02em}
+h1{font-size:clamp(31px,6.4vw,60px)}
+h2{font-size:clamp(26px,4.6vw,42px)}
+h3{font-size:clamp(19px,2.6vw,24px)}
+p{margin:0 0 1.1em}
+.besar{font-size:clamp(17px,2.2vw,21px); line-height:1.62}
+
+/* ── kepala ── */
+header{position:sticky; top:0; z-index:40; background:rgba(251,250,246,.93); backdrop-filter:blur(10px); border-bottom:1px solid var(--garis)}
+header .bungkus{display:flex; align-items:center; justify-content:space-between; gap:16px; height:64px}
+.merek{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; color:var(--gelap); font-size:17px}
+.merek .titik{width:11px; height:11px; border-radius:3px; background:var(--hijau); box-shadow:0 0 0 3px rgba(203,238,79,.28)}
+.nav{display:flex; align-items:center; gap:22px; font-size:14.5px; font-weight:600}
+.nav a{text-decoration:none; color:var(--redup)}
+.nav a:hover{color:var(--gelap)}
+@media(max-width:720px){.nav .sembunyi-hp{display:none}}
+
+/* ── tombol ── */
+.tombol{
+  display:inline-flex; align-items:center; gap:10px; text-decoration:none;
+  background:var(--gelap); color:var(--krim); font-weight:700; font-size:16px;
+  padding:15px 26px; border-radius:999px; border:1px solid var(--gelap);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.tombol:hover{transform:translateY(-1px); box-shadow:0 10px 24px rgba(20,24,26,.18)}
+.tombol.terang{background:var(--hijau); color:var(--gelap); border-color:var(--hijau)}
+.tombol.garis{background:transparent; color:var(--gelap)}
+.tombol small{display:block; font-weight:500; font-size:12px; opacity:.72; letter-spacing:.01em}
+
+/* ── hero ── */
+.hero{background:var(--gelap); color:#DCE0D8; padding:clamp(48px,8vw,96px) 0 0; overflow:hidden}
+.hero h1{color:var(--krim)}
+.hero .kisi{display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(24px,5vw,64px); align-items:end}
+.hero .kiri{padding-bottom:clamp(48px,8vw,96px)}
+.mata{font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--hijau); margin-bottom:18px}
+.hero p{color:#A8B0A4}
+.hero .aksi{display:flex; flex-wrap:wrap; gap:14px; margin-top:30px}
+.hero .catatan{margin-top:18px; font-size:13.5px; color:#79806F}
+.hp-bingkai{
+  border-radius:26px 26px 0 0; overflow:hidden; background:#0C0F10;
+  border:8px solid #262C28; border-bottom:0; box-shadow:0 -8px 60px rgba(203,238,79,.09);
+  max-width:340px; margin:0 auto;
+}
+@media(max-width:860px){
+  .hero .kisi{grid-template-columns:1fr; gap:26px}
+  .hero .kiri{padding-bottom:0}
+  .hp-bingkai{max-width:270px}
+}
+
+/* ── bagian ── */
+section{padding:clamp(56px,9vw,110px) 0}
+.pucat{background:var(--krim2)}
+.judul-bagian{max-width:680px; margin-bottom:clamp(30px,5vw,56px)}
+.judul-bagian p{font-size:clamp(16px,2vw,19px); color:var(--redup); margin:0}
+
+/* ── keluhan ── */
+.keluhan{display:grid; grid-template-columns:repeat(3,1fr); gap:20px}
+.keluhan article{background:var(--krim); border:1px solid var(--garis); border-radius:20px; padding:28px 26px}
+.keluhan .nomor{font-size:13px; font-weight:700; color:var(--hijau); background:var(--gelap); width:34px; height:34px; border-radius:10px; display:grid; place-items:center; margin-bottom:18px}
+.keluhan h3{font-size:20px; margin-bottom:.45em}
+.keluhan p{margin:0; font-size:15.5px; color:var(--redup)}
+@media(max-width:820px){.keluhan{grid-template-columns:1fr}}
+
+/* ── fitur ── */
+.fitur{display:grid; grid-template-columns:1fr 1fr; gap:clamp(28px,6vw,72px); align-items:center; margin-bottom:clamp(56px,9vw,104px)}
+.fitur:last-child{margin-bottom:0}
+.fitur.balik .teks{order:2}
+.fitur .layar{max-width:330px; margin:0 auto; border-radius:22px; overflow:hidden; border:1px solid var(--garis); box-shadow:0 22px 50px rgba(20,24,26,.10)}
+.fitur ul{list-style:none; margin:0; padding:0}
+.fitur li{position:relative; padding-left:26px; margin-bottom:11px; font-size:16px}
+.fitur li::before{content:''; position:absolute; left:0; top:9px; width:9px; height:9px; border-radius:3px; background:var(--hijau); box-shadow:0 0 0 2px rgba(203,238,79,.3)}
+@media(max-width:860px){
+  .fitur{grid-template-columns:1fr}
+  .fitur.balik .teks{order:0}
+}
+
+/* ── kutipan besar ── */
+.tegas{background:var(--gelap); color:var(--krim); text-align:center}
+.tegas h2{color:var(--krim); max-width:840px; margin:0 auto .4em}
+.tegas p{color:#A8B0A4; max-width:640px; margin:0 auto}
+
+/* ── harga ── */
+.harga{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; align-items:stretch}
+.kartu{background:var(--krim); border:1px solid var(--garis); border-radius:22px; padding:30px 28px; display:flex; flex-direction:column}
+.kartu.pilihan{background:var(--gelap); color:#B9C0B4; border-color:var(--gelap)}
+.kartu.pilihan h3,.kartu.pilihan .angka{color:var(--krim)}
+.kartu .label{font-size:12.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--redup); margin-bottom:14px}
+.kartu.pilihan .label{color:var(--hijau)}
+.angka{font-size:34px; font-weight:800; color:var(--gelap); letter-spacing:-.03em; line-height:1.1}
+.angka span{font-size:15px; font-weight:600; color:var(--redup)}
+.kartu.pilihan .angka span{color:#8A9285}
+.kartu p{font-size:15px; margin:14px 0 0}
+@media(max-width:820px){.harga{grid-template-columns:1fr}}
+
+/* ── unduh ── */
+.unduh-kotak{background:var(--gelap); color:#B9C0B4; border-radius:26px; padding:clamp(30px,5vw,52px); display:grid; grid-template-columns:1.25fr .75fr; gap:clamp(24px,4vw,48px); align-items:center}
+.unduh-kotak h2{color:var(--krim)}
+.rinci{font-size:13.5px; border-top:1px solid #2C332E; padding-top:16px; margin-top:22px}
+.rinci div{display:flex; justify-content:space-between; gap:14px; padding:5px 0; border-bottom:1px dashed #262C28}
+.rinci div:last-child{border-bottom:0}
+.rinci b{color:#DCE0D8; font-weight:600}
+.sidik{word-break:break-all; font-size:11.5px; color:#79806F; margin-top:10px}
+@media(max-width:860px){.unduh-kotak{grid-template-columns:1fr}}
+
+/* ── langkah ── */
+.langkah{counter-reset:l; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:36px}
+.langkah li{list-style:none; counter-increment:l; background:var(--krim); border:1px solid var(--garis); border-radius:18px; padding:22px 20px; font-size:15px}
+.langkah li::before{content:counter(l); display:grid; place-items:center; width:30px; height:30px; border-radius:9px; background:var(--gelap); color:var(--hijau); font-weight:700; font-size:14px; margin-bottom:13px}
+@media(max-width:860px){.langkah{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.langkah{grid-template-columns:1fr}}
+
+/* ── tanya ── */
+.tanya details{border-bottom:1px solid var(--garis); padding:20px 0}
+.tanya summary{cursor:pointer; font-weight:700; color:var(--gelap); font-size:17.5px; list-style:none; display:flex; justify-content:space-between; gap:16px; align-items:flex-start}
+.tanya summary::-webkit-details-marker{display:none}
+.tanya summary::after{content:'+'; font-weight:600; color:var(--redup); font-size:23px; line-height:1}
+.tanya details[open] summary::after{content:'−'}
+.tanya p{margin:14px 0 0; font-size:16px; color:var(--redup); max-width:760px}
+
+footer{background:var(--gelap); color:#79806F; padding:52px 0 40px; font-size:14.5px}
+footer a{color:#B9C0B4; text-decoration:none}
+footer a:hover{color:var(--hijau)}
+.kaki-kisi{display:flex; flex-wrap:wrap; gap:20px; justify-content:space-between; align-items:flex-start}
+
+/* ── lencana unduh ──
+   Dirancang sendiri, BUKAN salinan lencana resmi Google Play / App Store: lencana mereka
+   adalah merek dagang yang hanya boleh dipakai untuk menautkan ke toko masing-masing. */
+.lencana{display:inline-flex; align-items:center; gap:13px; text-decoration:none;
+  background:var(--hijau); color:var(--gelap); border:1px solid var(--hijau);
+  padding:12px 24px 12px 18px; border-radius:16px; line-height:1.15;
+  box-shadow:0 8px 22px rgba(203,238,79,.22);
+  transition:transform .13s ease, box-shadow .13s ease}
+.lencana:hover{transform:translateY(-2px); box-shadow:0 14px 30px rgba(203,238,79,.3)}
+.gp-lencana{display:inline-block; line-height:0; border-radius:10px; transition:transform .15s}
+.gp-lencana img{display:block; height:64px; width:auto}
+.gp-lencana:hover{transform:translateY(-2px)}
+.lencana svg{flex:0 0 auto}
+.lencana .baris1{display:block; font-size:11.5px; font-weight:700; letter-spacing:.13em;
+  text-transform:uppercase; opacity:.72}
+.lencana .baris2{display:block; font-size:19px; font-weight:800; letter-spacing:-.01em}
+.lencana .baris3{display:block; font-size:11.5px; font-weight:600; opacity:.66; margin-top:2px}
+.lencana.gelap{background:var(--gelap); color:var(--krim); border-color:var(--gelap);
+  box-shadow:0 8px 22px rgba(20,24,26,.22)}
+.lencana.gelap:hover{box-shadow:0 14px 30px rgba(20,24,26,.3)}
+</style>
+</head>
+<body>
+<div id="pita-gangguan" style="position:relative;z-index:2147483000;background:#8a1c12;color:#fff;font:600 14px/1.45 system-ui,Segoe UI,Arial,sans-serif;text-align:center;padding:9px 14px">Sedang ada gangguan pada layanan aplikasi. <a href="https://status.posretailsystem.com" style="color:#fff;text-decoration:underline">Lihat info terbaru</a></div>
+
+<header>
+  <div class="bungkus">
+    <a class="merek" href="/"><span class="titik"></span> PRS <span style="color:var(--redup);font-weight:600">MiniPos</span></a>
+    <nav class="nav">
+      <a class="sembunyi-hp" href="#kenapa">Kenapa</a>
+      <a class="sembunyi-hp" href="#fitur">Isinya</a>
+      <a class="sembunyi-hp" href="#harga">Harga</a>
+      <a href="#unduh" style="color:var(--gelap)">Unduh</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="bungkus kisi">
+    <div class="kiri">
+      <div class="mata">Untuk warung, kedai, dan lapak kecil</div>
+      <h1>Warung kecil juga berhak tahu untungnya.</h1>
+      <p class="besar">Seharian melayani pembeli. Uang di laci menumpuk. Tapi begitu ditanya
+        “hari ini untung berapa?”, jawabannya cuma kira-kira.</p>
+      <p class="besar">PRS MiniPos mencatat jualan, utang pelanggan, dan pengeluaran dalam satu HP —
+        lalu memberi tahu angkanya sebelum Anda menutup warung.</p>
+      <div class="aksi">
+        <a class="gp-lencana" href="https://play.google.com/store/apps/details?id=com.prs.posmini"><img src="/img/google-play-badge-id.png" width="646" height="250" alt="Dapatkan di Google Play — PRS MiniPos"></a>
+        <a class="tombol garis" href="#fitur" style="color:#DCE0D8;border-color:#3A423C">Lihat isinya</a>
+      </div>
+      <p class="catatan">Gratis 30 hari penuh. Tanpa kartu kredit, tanpa alat tambahan.</p>
+    </div>
+    <div>
+      <div class="hp-bingkai">
+        <img src="/img/minipos/menu.webp" width="840" height="1794" alt="Layar menu PRS MiniPos: Jual, Barang, Pelanggan, Laporan, Stok, Pengaturan, Biaya, Laba, dan Akun Saya" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="kenapa">
+  <div class="bungkus">
+    <div class="judul-bagian">
+      <h2>Bukan warungnya yang kecil. Catatannya yang hilang.</h2>
+      <p>Tiga hal yang diam-diam menggerogoti warung, dan hampir tidak pernah ketahuan
+        sampai uangnya benar-benar habis.</p>
+    </div>
+    <div class="keluhan">
+      <article>
+        <div class="nomor mono">01</div>
+        <h3>Utang yang cuma diingat</h3>
+        <p>“Nanti saya bayar, Bu.” Anda mengangguk. Seminggu kemudian Anda ragu: dia sudah bayar
+          atau belum? Yang ragu biasanya mengalah — dan yang mengalah selalu warung.</p>
+      </article>
+      <article>
+        <div class="nomor mono">02</div>
+        <h3>Uang jualan dan uang belanja bercampur</h3>
+        <p>Galon isi ulang, plastik, sedotan, listrik. Semua diambil dari laci yang sama.
+          Laci penuh terasa seperti untung, padahal separuhnya modal yang belum kembali.</p>
+      </article>
+      <article>
+        <div class="nomor mono">03</div>
+        <h3>Buku tulis tidak pernah ditanya balik</h3>
+        <p>Buku bisa menampung angka, tapi tidak bisa menjawab. Barang mana yang paling laris
+          bulan ini? Kasir mana yang jualannya paling banyak? Buku diam saja.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="tegas">
+  <div class="bungkus">
+    <h2>Anda tidak perlu jadi ahli komputer. Anda cuma perlu tahu angkanya.</h2>
+    <p>Semua istilah di dalam aplikasi ditulis dengan bahasa warung: jual, barang, utang,
+      biaya, laba. Tidak ada satu pun kata yang harus Anda cari artinya dulu.</p>
+  </div>
+</section>
+
+<section id="fitur">
+  <div class="bungkus">
+    <div class="judul-bagian">
+      <h2>Isinya sederhana. Sengaja.</h2>
+      <p>Setiap layar dibuat untuk dipakai sambil berdiri, satu tangan memegang HP,
+        satu tangan menyerahkan barang.</p>
+    </div>
+
+    <div class="fitur">
+      <div class="teks">
+        <h3>Jualan selesai dalam hitungan detik</h3>
+        <p>Ketuk barangnya, jumlahnya naik. Totalnya langsung terlihat besar-besar, jadi
+          pembeli pun ikut membacanya dan tidak ada salah paham soal kembalian.</p>
+        <ul>
+          <li>Tunai, QRIS, atau kasbon — tiga ketukan</li>
+          <li>Tetap jalan saat sinyal hilang, tersimpan sendiri begitu sinyal kembali</li>
+          <li>Struk bisa dicetak ke printer kecil Bluetooth, atau tidak sama sekali</li>
+        </ul>
+      </div>
+      <div><img class="layar" src="/img/minipos/kasir.webp" width="840" height="1794" alt="Layar Jual PRS MiniPos dengan keranjang berisi dua barang dan total Rp 8.000" loading="lazy"></div>
+    </div>
+
+    <div class="fitur balik">
+      <div class="teks">
+        <h3>QRIS warung Anda, di layar, dengan nominal sebesar mungkin</h3>
+        <p>Pindai stiker QRIS warung Anda satu kali. Setelah itu kodenya tampil tajam di layar
+          setiap kali ada yang membayar — tidak perlu mencari stiker yang tertutup dagangan,
+          tidak perlu memfoto ulang tiap kali stikernya kusut.</p>
+        <p>Nominalnya ditulis <strong>sebesar mungkin di atas kodenya</strong>, karena di
+          situlah salah ketik terjadi. Uangnya masuk langsung ke rekening Anda sendiri —
+          PRS tidak pernah menjadi perantara uang pembeli, dan tidak mengubah kode Anda
+          sedikit pun.</p>
+        <ul>
+          <li>Satu kode QRIS bisa dipasang ke semua warung Anda sekaligus</li>
+          <li>Nama penerima ikut tampil, jadi kasir tahu uangnya masuk ke rekening yang benar</li>
+          <li>Tombol "Uang sudah masuk" tetap ditekan manusia — aplikasi tidak memutuskan sendiri</li>
+        </ul>
+      </div>
+      <div><img class="layar" src="/img/minipos/qris.webp" width="840" height="1794" alt="Layar bayar QRIS PRS MiniPos: nominal Rp 8.000 ditulis besar di atas kode QRIS warung" loading="lazy"></div>
+    </div>
+
+    <div class="fitur">
+      <div class="teks">
+        <h3>Omzet dikurangi pengeluaran. Itu laba Anda.</h3>
+        <p>Catat galon, plastik, sedotan, dan listrik di menu Biaya. Aplikasi mengurangkannya
+          sendiri dari omzet, lalu menunjukkan hasilnya per hari, per warung, dan per kasir —
+          lengkap dengan grafiknya.</p>
+        <ul>
+          <li>Pilih sendiri periodenya: hari ini, kemarin, 7 hari, atau bulan ini</li>
+          <li>Punya beberapa warung? Lihat semuanya sekaligus, atau satu per satu</li>
+          <li>Stok ikut berkurang tiap penjualan, jadi Anda tahu kapan harus kulakan</li>
+        </ul>
+      </div>
+      <div><img class="layar" src="/img/minipos/pengaturan.webp" width="840" height="1794" alt="Layar Pengaturan PRS MiniPos: kode QRIS, deteksi pembayaran masuk, printer, dan kasir" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="pucat">
+  <div class="bungkus">
+    <div class="judul-bagian">
+      <h2>Warungnya boleh banyak. Pantauannya cukup dari satu HP.</h2>
+      <p>Tiap warung berjualan dengan HP-nya sendiri; laba semuanya terlihat dari HP Anda.</p>
+    </div>
+    <div class="keluhan">
+      <article>
+        <div class="nomor mono">·</div>
+        <h3>Satu akun, satu HP</h3>
+        <p>Setiap kasir hanya bisa berjualan di warung tempat dia ditugaskan, dan satu akun
+          hanya bisa dipakai di satu HP. Kalau akun yang sama dipakai masuk di HP lain, HP
+          yang lama keluar sendiri. Jadi kalau ada selisih, Anda tahu harus bertanya kepada
+          siapa. Dalam satu warung, sampai tiga kasir boleh berjualan bersamaan tanpa biaya
+          tambahan.</p>
+      </article>
+      <article>
+        <div class="nomor mono">·</div>
+        <h3>Laporan gabungan maupun terpisah</h3>
+        <p>Lihat laba semua warung dalam satu angka, atau bandingkan cabang satu dengan
+          yang lain — tanpa berpindah aplikasi.</p>
+      </article>
+      <article>
+        <div class="nomor mono">·</div>
+        <h3>Bayar sekaligus, tanggalnya diseragamkan</h3>
+        <p>Perpanjang semua warung dalam satu tagihan. Tanggal berakhirnya disamakan dan
+          selisih harinya dihitung pro-rata, jadi tidak ada hari yang hangus.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="bungkus" style="max-width:860px">
+    <div class="judul-bagian">
+      <h2>Sehari di warung, dengan dan tanpa catatan</h2>
+      <p>Bukan daftar fitur. Ini urutan kejadian yang sama, dilihat dua kali.</p>
+    </div>
+
+    <h3>Pagi: membuka warung</h3>
+    <p>Tanpa catatan, pagi dimulai dengan tebakan. Uang di laci bercampur antara kembalian
+      kemarin, modal belanja, dan sisa untung yang belum diambil. Tidak ada yang tahu persis
+      berapa yang boleh dipakai.</p>
+    <p>Dengan PRS MiniPos, Anda membuka aplikasi dan langsung melihat angka kemarin: omzetnya
+      berapa, keluarnya berapa, sisanya berapa. Belanja pagi jadi keputusan, bukan perasaan.</p>
+
+    <h3>Siang: ramai, dan semua terjadi cepat</h3>
+    <p>Pembeli datang bersamaan. Ada yang bayar tunai, ada yang mau QRIS, ada yang menitip
+      utang. Di buku tulis, tiga hal itu ditulis di tiga tempat berbeda — kalau sempat ditulis.</p>
+    <p>Di aplikasi, ketiganya satu alur yang sama. Ketuk barangnya, pilih caranya, selesai.
+      Kalau QRIS, kodenya muncul dengan nominal yang sudah terisi. Kalau utang, namanya
+      tercatat lengkap dengan tanggalnya, dan tidak akan hilang meski Anda lupa.</p>
+
+    <h3>Sore: pengeluaran yang sering lupa dicatat</h3>
+    <p>Galon habis, beli lagi. Plastik menipis, beli lagi. Bayar listrik. Semuanya diambil
+      dari laci, dan hampir tidak pernah tercatat karena rasanya "cuma sedikit". Sedikit yang
+      diulang tiga puluh kali dalam sebulan adalah alasan paling umum kenapa warung terasa
+      ramai tetapi tidak berkembang.</p>
+    <p>Menu Biaya dibuat khusus untuk itu. Catat sekali, dua ketukan, dan angkanya langsung
+      ikut mengurangi laba hari itu.</p>
+
+    <h3>Malam: menutup warung</h3>
+    <p>Inilah bedanya yang paling terasa. Anda tidak menghitung ulang apa pun. Buka menu Laba,
+      dan angkanya sudah ada: omzet hari ini, pengeluaran hari ini, dan selisihnya. Kalau
+      Anda punya lebih dari satu warung, semuanya berjajar dalam satu layar.</p>
+
+    <h3>Punya lebih dari satu warung? Ini yang berubah</h3>
+    <p>Warung yang berhasil biasanya melahirkan warung kedua. Di situlah catatan tangan
+      benar-benar menyerah: dua buku, dua laci, dan dua orang yang sama-sama merasa sudah
+      menyetor.</p>
+    <p>PRS MiniPos menangani multi cabang sejak awal, bukan sebagai tambahan. Setiap cabang
+      punya nomornya sendiri, kasirnya sendiri, dan stoknya sendiri — sementara Anda sebagai
+      pemilik melihat semuanya dari satu HP: omzet, laba, dan jumlah transaksi tiap cabang
+      berjajar dalam satu layar, lengkap dengan totalnya. Laporan bisa dilihat gabungan untuk
+      tahu keadaan usaha secara keseluruhan, atau dipisah per cabang untuk tahu cabang mana
+      yang sebenarnya menopang yang lain.</p>
+    <p>Yang <em>tidak</em> kami buat adalah berpindah warung di tengah pemakaian, dan itu
+      disengaja: satu ketukan yang keliru sudah cukup membuat penjualan tercatat di cabang
+      yang salah, dan kesalahan seperti itu baru ketahuan berhari-hari kemudian. Kalau Anda
+      sendiri yang mau berjualan di cabang lain, keluar lalu masuk lagi memilih cabang itu —
+      dan sejak itu layarnya jelas menyebut cabang mana yang sedang terbuka.</p>
+    <p>Pembagian tanggung jawabnya juga jelas. Kasir hanya bisa berjualan di cabang tempat ia
+      ditugaskan, dan hanya pemilik yang bisa membuka laporan, mengubah harga, atau menambah
+      barang. Jadi ketika ada selisih, Anda tidak perlu menuduh siapa-siapa — riwayatnya
+      sudah menunjukkan sendiri siapa yang melayani penjualan itu.</p>
+
+    <h3>Kenapa software kasir warung berbeda dari software kasir toko besar</h3>
+    <p>Kebanyakan software kasir dirancang untuk toko dengan gudang, bagian pembelian, dan
+      staf yang khusus mengurus data. Warung tidak punya itu. Yang ada hanya pemilik yang
+      merangkap kasir, sambil menyeduh teh dan melayani pembeli.</p>
+    <p>Karena itu PRS MiniPos sengaja tidak menyalin software kasir besar dan mengecilkannya.
+      Layarnya dibangun ulang dari kebiasaan warung: barang dipilih dengan mengetuk, bukan
+      dengan mengetik kode; harga bisa diubah langsung; dan tidak ada satu pun langkah yang
+      mengharuskan Anda menunggu jaringan.</p>
+    <p>Kalau usaha Anda tumbuh melewati ukuran warung — punya gudang, banyak cabang, dan
+      butuh laporan keuangan yang lengkap — PRS punya versi penuh untuk minimarket dan toko
+      besar, dan data Anda bisa dibawa naik ke sana.</p>
+  </div>
+</section>
+
+<section id="harga">
+  <div class="bungkus">
+    <div class="judul-bagian">
+      <h2>Harganya sepadan dengan sekotak teh.</h2>
+      <p>Dihitung per warung, dengan tiga kasir bersamaan sudah termasuk. Tidak ada biaya
+        pemasangan, dan tidak ada potongan dari penjualan Anda.</p>
+    </div>
+    <div class="harga">
+      <div class="kartu">
+        <div class="label mono">Coba dulu</div>
+        <div class="angka">Gratis <span>/ 30 hari</span></div>
+        <p>Seluruh isinya, tanpa dikurangi. Tanpa kartu kredit. Kalau tidak cocok, berhenti
+          saja — data Anda tidak ke mana-mana.</p>
+      </div>
+      <div class="kartu pilihan">
+        <div class="label mono">Paling banyak dipakai</div>
+        <div class="angka">Rp 50.000 <span>/ bulan / warung</span></div>
+        <p>Kasirnya boleh sebanyak-banyaknya orang, dan tiga di antaranya bisa berjualan
+          bersamaan tanpa biaya tambahan. Laporan lengkap, QRIS bernominal, dan pembaruan
+          aplikasi selamanya selama berlangganan.</p>
+      </div>
+      <div class="kartu">
+        <div class="label mono">Setahun</div>
+        <div class="angka">Rp 500.000 <span>/ tahun / warung</span></div>
+        <p>Hemat dua bulan. Cocok untuk warung yang sudah jalan dan tidak ingin memikirkan
+          tagihan tiap bulan.</p>
+      </div>
+    </div>
+    <p style="margin-top:26px;font-size:15px;color:var(--redup)">
+      Kafe atau warung ramai yang membuka lebih dari tiga kasir <em>sekaligus</em>?
+      Kasir keempat dan seterusnya Rp 20.000 per kasir per bulan, dihitung dari jumlah
+      terbanyak yang pernah berjualan bersamaan. Kasir yang bergiliran shift tidak
+      dihitung — yang dihitung hanya yang benar-benar barengan.
+    </p>
+    <p style="margin-top:14px;font-size:15px;color:var(--redup)">
+      Punya 20 warung atau lebih? Ada harga borongan — hubungi kami lewat
+      <a href="/" style="color:var(--gelap)">posretail.id</a>.
+    </p>
+  </div>
+</section>
+
+<section id="unduh">
+  <div class="bungkus">
+    <div class="unduh-kotak">
+      <div>
+        <h2>Unduh sekarang, jualan sore ini juga.</h2>
+        <p>Pemasangannya sekitar dua menit. Anda hanya perlu HP Android dan nomor telepon
+          yang aktif.</p>
+        <p style="margin-top:24px">
+          <a class="gp-lencana" href="https://play.google.com/store/apps/details?id=com.prs.posmini"><img src="/img/google-play-badge-id.png" width="646" height="250" alt="Dapatkan di Google Play — PRS MiniPos"></a>
+        </p>
+        <div class="rinci mono">
+          <div><span>Untuk</span> <b>Android 7.0 ke atas</b></div>
+          <div><span>Dari</span> <b>Google Play</b></div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:15px;margin:0 0 14px;color:#8A9285">
+          <strong style="color:#DCE0D8">Dipasang lewat Google Play.</strong> Ketuk tombol di
+          samping, lalu pasang PRS MiniPos seperti aplikasi lain di HP Anda. Tidak ada
+          peringatan pemasangan.
+        </p>
+        <p style="font-size:15px;margin:0;color:#8A9285">
+          <strong style="color:#DCE0D8">Pembaruan otomatis.</strong> Pembaruan berikutnya
+          datang lewat Google Play — Anda tidak perlu kembali ke halaman ini.
+        </p>
+      </div>
+    </div>
+
+    <p style="margin-top:26px;font-size:15.5px">
+      Butuh bantuan memasang? <a href="/minipos-pasang.html" style="color:var(--gelap);font-weight:700">Baca panduan pemasangan</a>
+      — berisi langkah untuk tiap peringatan yang mungkin muncul.
+    </p>
+
+    <ol class="langkah">
+      <li>Unduh berkasnya, lalu ketuk untuk memasang. Bila HP bertanya, izinkan.</li>
+      <li>Daftarkan warung Anda — nama, tempat, dan nomor HP.</li>
+      <li>Masukkan barang jualan beserta harganya.</li>
+      <li>Layani pembeli pertama. Sisanya berjalan sendiri.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="pucat tanya">
+  <div class="bungkus" style="max-width:860px">
+    <h2 style="margin-bottom:.8em">Yang biasanya ditanyakan</h2>
+
+    <details open>
+      <summary>Apakah tetap bisa dipakai kalau sinyal hilang?</summary>
+      <p>Bisa. Penjualan dicatat di HP lebih dulu, lalu dikirim sendiri ke server begitu sinyal
+        kembali. Anda tidak perlu menunggu, dan tidak ada transaksi yang batal karena jaringan.</p>
+    </details>
+
+    <details>
+      <summary>Uang pembeli lewat PRS dulu, atau langsung ke saya?</summary>
+      <p>Langsung ke Anda. Yang ditampilkan adalah kode QRIS milik warung Anda sendiri,
+        apa adanya — PRS tidak mengubah isinya dan tidak menerbitkan kode pembayaran, karena
+        yang berhak menerbitkan QRIS kepada merchant hanyalah penyedia jasa pembayaran
+        berizin. PRS tidak pernah memegang uang pembeli dan tidak mengambil potongan dari
+        penjualan.</p>
+    </details>
+
+    <details>
+      <summary>Aplikasi saya dulu dipasang dari berkas APK, bagaimana sekarang?</summary>
+      <p>Pasang ulang dari Google Play; PRS MiniPos kini hanya diedarkan dan diperbarui lewat
+        Google Play. Kalau Google Play menolak memasang karena aplikasi lama masih ada, copot
+        dulu aplikasi yang lama. Sebelum mencopot, pastikan semua penjualan sudah terkirim
+        ke server.</p>
+    </details>
+
+    <details>
+      <summary>Kalau saya berhenti berlangganan, data saya hilang?</summary>
+      <p>Tidak. Data warung Anda tetap tersimpan. Yang berhenti hanyalah aksesnya, dan begitu
+        diperpanjang, semuanya kembali seperti semula.</p>
+    </details>
+
+    <details>
+      <summary>Berapa banyak barang yang bisa dimasukkan?</summary>
+      <p>Sampai 300 jenis barang per warung — jauh di atas kebutuhan warung pada umumnya.
+        Kalau usaha Anda tumbuh melewati itu, Anda sudah siap naik ke PRS penuh, dan datanya
+        bisa dibawa.</p>
+    </details>
+
+    <details>
+      <summary>Berapa kasir yang boleh berjualan sekaligus dalam satu warung?</summary>
+      <p>Tiga kasir bersamaan sudah termasuk harga langganan, dan jumlah orang yang
+        didaftarkan sebagai kasir tidak dibatasi. Kalau warung Anda pernah membuka lebih
+        dari tiga kasir <em>di jam yang sama</em>, kasir keempat dan seterusnya dikenakan
+        Rp 20.000 per kasir per bulan. Kasir yang bergiliran shift tidak dihitung: yang
+        dihitung hanya jumlah terbanyak yang benar-benar berjualan bersamaan. Kasir yang
+        sudah tidak dipakai cukup dikeluarkan dari aplikasi, dan tagihan berikutnya turun
+        sendiri.</p>
+    </details>
+
+    <details>
+      <summary>Apakah aman kalau HP saya dipegang orang lain?</summary>
+      <p>Setiap kasir masuk dengan PIN-nya sendiri. Salah PIN lima kali berturut-turut akan
+        mengunci akun itu sementara. Laporan, harga, dan pengaturan hanya bisa dibuka pemilik,
+        bukan kasir.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="bungkus kaki-kisi">
+    <div>
+      <div style="color:#DCE0D8;font-weight:800;margin-bottom:6px">PRS MiniPos</div>
+      <div>Bagian dari ekosistem PRS — Point of Retail System.</div>
+    </div>
+    <div>
+      <a href="/unduh.html">Unduh aplikasi PRS</a> ·
+      <a href="/minipos-pasang.html">Cara memasang</a> ·
+      <a href="/minipos-privasi.html">Kebijakan privasi</a> ·
+      <a href="/">posretail.id</a> ·
+      <a href="#unduh">Unduh</a> ·
+      <a href="#harga">Harga</a>
+    </div>
+    <div>CV. Pos Retail Solusindo</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PRS MiniPos",
+  "operatingSystem": "Android 7.0",
+  "applicationCategory": "BusinessApplication",
+  "description": "Aplikasi kasir untuk warung, kedai, dan lapak kecil. Mencatat penjualan, utang pelanggan, stok, dan pengeluaran dalam satu HP Android, lalu menghitung laba per hari, per warung, dan per kasir.",
+  "url": "https://posretail.id/minipos.html",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.prs.posmini",
+  "datePublished": "2026-09-05",
+  "inLanguage": "id-ID",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CV. Pos Retail Solusindo",
+    "url": "https://posretail.id/"
+  },
+  "offers": [
+    {"@type": "Offer", "name": "Bulanan", "price": "50000", "priceCurrency": "IDR", "description": "Per warung per bulan, sesudah masa coba 30 hari."},
+    {"@type": "Offer", "name": "Tahunan", "price": "500000", "priceCurrency": "IDR", "description": "Per warung per tahun."}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PRS \u2014 Point of Retail System",
+  "url": "https://posretail.id/",
+  "inLanguage": "id-ID"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://posretail.id/"},
+    {"@type": "ListItem", "position": 2, "name": "PRS MiniPos", "item": "https://posretail.id/minipos.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Apakah PRS MiniPos tetap bisa dipakai kalau sinyal hilang?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Bisa. Penjualan dicatat di HP lebih dulu, lalu dikirim sendiri ke server begitu sinyal kembali. Tidak ada transaksi yang batal karena jaringan."}},
+    {"@type": "Question", "name": "Uang pembeli lewat PRS dulu atau langsung ke pemilik warung?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Langsung ke pemilik warung. Yang ditampilkan adalah kode QRIS milik warung itu sendiri, apa adanya; PRS tidak mengubah isinya dan tidak menerbitkan kode pembayaran, tidak memegang uang pembeli, dan tidak mengambil potongan dari penjualan."}},
+    {"@type": "Question", "name": "Aplikasi saya dulu dipasang dari berkas APK, bagaimana sekarang?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Pasang ulang dari Google Play; PRS MiniPos kini hanya diedarkan dan diperbarui lewat Google Play. Kalau Google Play menolak memasang karena aplikasi lama masih ada, copot dulu aplikasi yang lama. Sebelum mencopot, pastikan semua penjualan sudah terkirim ke server."}},
+    {"@type": "Question", "name": "Kalau berhenti berlangganan, apakah data hilang?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Data warung tetap tersimpan; yang berhenti hanya aksesnya, dan begitu diperpanjang semuanya kembali seperti semula."}},
+    {"@type": "Question", "name": "Berapa banyak barang yang bisa dimasukkan?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sampai 300 jenis barang per warung. Kalau usaha tumbuh melewati itu, datanya bisa dibawa naik ke PRS versi penuh."}},
+    {"@type": "Question", "name": "Berapa harga PRS MiniPos?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Gratis 30 hari, lalu Rp 50.000 per bulan per warung atau Rp 500.000 per tahun per warung. Tiga kasir yang berjualan bersamaan sudah termasuk; kasir keempat dan seterusnya yang berjualan di jam yang sama dikenakan Rp 20.000 per kasir per bulan. Tidak ada biaya pemasangan dan tidak ada potongan dari penjualan."}},
+    {"@type": "Question", "name": "Berapa kasir yang boleh berjualan sekaligus dalam satu warung PRS MiniPos?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Tiga kasir bersamaan sudah termasuk harga langganan, dan jumlah orang yang didaftarkan sebagai kasir tidak dibatasi. Kalau lebih dari tiga kasir berjualan di jam yang sama, kasir keempat dan seterusnya dikenakan Rp 20.000 per kasir per bulan, dihitung dari jumlah terbanyak yang pernah bersamaan. Kasir yang bergiliran shift tidak dihitung."}}
+  ]
+}
+</script>
+</body>
+</html>

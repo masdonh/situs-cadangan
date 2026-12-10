@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══ PRIMARY SEO ═══ -->
+<title>FIFO vs Moving Average: Pilih Metode HPP Retail | PRS</title>
+<meta name="description" content="Perbandingan FIFO vs Moving Average Cost untuk retail Indonesia: contoh perhitungan nyata, dampak ke laba, dan kesesuaian dengan PSAK 14.">
+<meta name="keywords" content="FIFO vs Moving Average, metode HPP, weighted average cost, rata-rata tertimbang, PSAK 14, metode persediaan, FIFO retail, average cost, akuntansi persediaan, HPP toko">
+<meta name="author" content="PRS – Point of Retail System">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://posretail.id/artikel/fifo-vs-moving-average.html">
+
+<!-- ═══ OPEN GRAPH ═══ -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://posretail.id/artikel/fifo-vs-moving-average.html">
+<meta property="og:title" content="FIFO vs Moving Average: Metode HPP Mana yang Tepat untuk Bisnis Retail?">
+<meta property="og:description" content="Perbandingan angka nyata FIFO vs Moving Average: dampak ke laba, kesesuaian PSAK 14, dan kapan memilih masing-masing.">
+<meta property="og:image" content="https://posretail.id/assets/og-artikel.jpg">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PRS Retail System">
+<meta property="article:published_time" content="2026-08-06">
+<meta property="article:modified_time" content="2026-08-06">
+<meta property="article:section" content="Akuntansi Retail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FIFO vs Moving Average untuk Bisnis Retail">
+<meta name="twitter:description" content="Contoh perhitungan nyata, dampak ke laba, kesesuaian PSAK 14, dan kapan memilih masing-masing metode.">
+<meta name="twitter:image" content="https://posretail.id/assets/og-artikel.jpg">
+
+<!-- ═══ SCHEMA.ORG ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "FIFO vs Moving Average untuk Bisnis Retail",
+      "url": "https://posretail.id/artikel/fifo-vs-moving-average.html",
+      "isPartOf": { "@type": "WebSite", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "breadcrumb": { "@id": "#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://posretail.id/" },
+        { "@type": "ListItem", "position": 2, "name": "Artikel Edukasi", "item": "https://posretail.id/artikel.html" },
+        { "@type": "ListItem", "position": 3, "name": "FIFO vs Moving Average", "item": "https://posretail.id/artikel/fifo-vs-moving-average.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "FIFO vs Moving Average: Metode HPP Mana yang Tepat untuk Bisnis Retail Anda?",
+      "description": "Perbandingan lengkap FIFO vs Moving Average Cost dengan contoh perhitungan angka nyata, dampak ke laba, kesesuaian PSAK 14, dan panduan memilih.",
+      "author": { "@type": "Organization", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "publisher": { "@type": "Organization", "name": "PRS Retail System", "logo": { "@type": "ImageObject", "url": "https://posretail.id/assets/img/logo_prs.png" } },
+      "datePublished": "2026-08-06",
+      "dateModified": "2026-08-06",
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": "https://posretail.id/artikel/fifo-vs-moving-average.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan utama FIFO dan Moving Average?",
+          "acceptedAnswer": { "@type": "Answer", "text": "FIFO (First In, First Out) menganggap barang yang dibeli lebih dulu terjual lebih dulu, sehingga HPP mengikuti harga beli batch terlama dan sistem harus melacak harga per batch. Moving Average menghitung ulang satu HPP rata-rata tertimbang setiap kali ada barang masuk, sehingga setiap item hanya punya satu nilai HPP yang selalu ter-update tanpa pelacakan batch." }
+        },
+        {
+          "@type": "Question",
+          "name": "Metode mana yang diizinkan PSAK 14?",
+          "acceptedAnswer": { "@type": "Answer", "text": "PSAK 14 (Persediaan) mengizinkan FIFO dan Weighted Average (rata-rata tertimbang / Moving Average). Metode LIFO tidak diizinkan. Keduanya sah untuk laporan keuangan di Indonesia — pilihan tergantung karakter bisnis, dan harus diterapkan konsisten." }
+        },
+        {
+          "@type": "Question",
+          "name": "Metode HPP mana yang lebih cocok untuk minimarket dan toko retail?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Untuk retail dengan ribuan SKU dan transaksi tinggi, Moving Average umumnya lebih praktis: tidak perlu melacak batch, HPP stabil terhadap fluktuasi harga supplier, dan perhitungannya bisa sepenuhnya otomatis di sistem POS. FIFO lebih relevan untuk barang berumur simpan ketat atau bernilai tinggi per unit yang memang dilacak per batch." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah hasil laba FIFO dan Moving Average berbeda?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ya, bisa berbeda pada periode ketika harga beli berubah. Saat harga naik, FIFO menghasilkan HPP lebih rendah (memakai harga lama) sehingga laba tampak lebih besar; Moving Average meratakan kenaikan sehingga laba lebih stabil. Dalam jangka panjang selisihnya mengecil, tetapi per periode bisa signifikan." }
+        },
+        {
+          "@type": "Question",
+          "name": "Bolehkah ganti metode dari FIFO ke Moving Average di tengah jalan?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Perubahan metode akuntansi persediaan tidak boleh dilakukan sembarangan — harus konsisten antar periode dan perubahan perlu justifikasi serta pengungkapan dalam laporan keuangan. Konsultasikan dengan akuntan Anda sebelum mengubah metode." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --lime:#c8f53e;--lime-dark:#a8d92e;--purple:#7c3aed;--purple-mid:#9f67f7;--teal:#06b6d4;
+  --bg:#0d0d14;--bg2:#13131f;--bg3:#1a1a2e;
+  --text:#f1f5f9;--text-muted:#94a3b8;--text-dim:#64748b;
+  --border:rgba(255,255,255,0.08);--radius:12px;--radius-lg:20px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.read-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--lime),var(--purple-mid));width:0;z-index:200;transition:width .1s linear}
+.main-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;background:rgba(13,13,20,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.nav-logo img{height:36px;width:auto}
+.nav-logo-text{display:flex;flex-direction:column;line-height:1}
+.nav-logo-text strong{font-size:1rem;font-weight:800;letter-spacing:-.01em}
+.nav-logo-text strong .prs-r{color:#e85d5d}
+.nav-logo-text strong .prs-w{color:#f1f5f9}
+.nav-logo-text span{font-size:.65rem;color:var(--text-dim);font-weight:500;letter-spacing:.5px}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{background:var(--lime);color:#0d0d14;font-size:.82rem;font-weight:700;padding:.55rem 1.25rem;border-radius:8px;text-decoration:none;transition:background .2s,transform .1s}
+.nav-cta:hover{background:var(--lime-dark);transform:translateY(-1px)}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.btn-login{display:inline-flex;align-items:center;gap:.4rem;background:transparent;color:var(--text-muted);font-size:.82rem;font-weight:600;padding:.5rem 1.1rem;border-radius:20px;border:1px solid rgba(255,255,255,.2);text-decoration:none;transition:border-color .2s,color .2s}
+.btn-login:hover{border-color:rgba(255,255,255,.4);color:var(--text)}
+.art-hero{position:relative;padding:8rem 2rem 3rem;max-width:860px;margin:0 auto;text-align:center}
+.art-hero::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:640px;height:420px;background:radial-gradient(ellipse,rgba(6,182,212,.18),transparent 65%);pointer-events:none}
+.art-hero::after{content:'';position:absolute;top:-40px;right:15%;width:340px;height:280px;background:radial-gradient(ellipse,rgba(200,245,62,.10),transparent 70%);pointer-events:none}
+.breadcrumb{display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.78rem;color:var(--text-dim);margin-bottom:1.5rem;position:relative;flex-wrap:wrap}
+.breadcrumb a{color:var(--text-dim);text-decoration:none;transition:color .15s}
+.breadcrumb a:hover{color:var(--lime)}
+.breadcrumb .sep{opacity:.4}
+.art-tagrow{display:flex;justify-content:center;gap:.5rem;margin-bottom:1.2rem;position:relative;flex-wrap:wrap}
+.article-tag{background:rgba(200,245,62,.08);border:1px solid rgba(200,245,62,.2);color:var(--lime);padding:.2rem .7rem;border-radius:20px;font-weight:700;font-size:.68rem}
+.article-tag.t{background:rgba(6,182,212,.1);border-color:rgba(6,182,212,.3);color:#22d3ee}
+.art-hero h1{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;line-height:1.18;margin-bottom:1.1rem;position:relative}
+.art-hero h1 .accent{background:linear-gradient(90deg,var(--lime),#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.art-hero .desc{font-size:1rem;color:var(--text-muted);line-height:1.85;max-width:640px;margin:0 auto;position:relative}
+.art-meta{display:flex;justify-content:center;gap:1.4rem;margin-top:1.4rem;font-size:.75rem;color:var(--text-dim);position:relative;flex-wrap:wrap}
+.art-meta b{color:var(--text-muted);font-weight:600}
+.toc{max-width:860px;margin:1.6rem auto 0;padding:0 2rem;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.toc a{font-size:.74rem;font-weight:600;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);background:var(--bg2);padding:.4rem .85rem;border-radius:20px;transition:all .15s}
+.toc a:hover{color:var(--lime);border-color:rgba(200,245,62,.35);transform:translateY(-1px)}
+.art-body{max-width:860px;margin:2.5rem auto 0;padding:0 2rem}
+.art-section{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-bottom:1.75rem;scroll-margin-top:90px;transition:border-color .3s}
+.art-section:hover{border-color:rgba(200,245,62,.15)}
+.art-section h2{font-size:1.45rem;font-weight:800;line-height:1.3;margin-bottom:1rem}
+.art-section h2 .accent{color:var(--lime)}
+.art-section h3{font-size:1.05rem;font-weight:800;color:var(--text);margin:1.6rem 0 .55rem}
+.art-section p{font-size:.92rem;color:var(--text-muted);line-height:1.9;margin-bottom:.8rem}
+.art-section strong{color:var(--text);font-weight:700}
+.art-section a{color:var(--lime);text-decoration:none}
+.art-section a:hover{text-decoration:underline}
+
+/* VS panel */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.vs-card{border-radius:var(--radius-lg);padding:1.6rem;border:1px solid var(--border)}
+.vs-card.fifo{background:linear-gradient(160deg,rgba(6,182,212,.12),rgba(255,255,255,.02))}
+.vs-card.mac{background:linear-gradient(160deg,rgba(200,245,62,.10),rgba(255,255,255,.02))}
+.vs-card .vs-name{font-size:1.05rem;font-weight:800;margin-bottom:.2rem}
+.vs-card.fifo .vs-name{color:#22d3ee}
+.vs-card.mac .vs-name{color:var(--lime)}
+.vs-card .vs-sub{font-size:.72rem;color:var(--text-dim);margin-bottom:.8rem}
+.vs-card ul{list-style:none}
+.vs-card li{font-size:.82rem;color:var(--text-muted);padding:.3rem 0 .3rem 1.3rem;position:relative;line-height:1.6}
+.vs-card li::before{content:'▸';position:absolute;left:.2rem;color:var(--text-dim)}
+.vs-badge{position:relative;text-align:center;margin:-.4rem 0}
+.vs-badge span{display:inline-block;background:var(--bg3);border:1px solid var(--border);color:var(--text-dim);font-weight:800;font-size:.72rem;padding:.3rem .8rem;border-radius:20px;letter-spacing:2px}
+
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid var(--border);border-radius:var(--radius)}
+.calc-table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:560px}
+.calc-table th{text-align:left;padding:.7rem .85rem;background:rgba(6,182,212,.10);border-bottom:1px solid var(--border);color:var(--text);font-size:.72rem;text-transform:uppercase;letter-spacing:.5px;font-weight:800}
+.calc-table td{padding:.65rem .85rem;border-bottom:1px solid rgba(255,255,255,.04);color:var(--text-muted)}
+.calc-table tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+.calc-table tr:hover td{background:rgba(200,245,62,.04)}
+.calc-table td.label{color:var(--text);font-weight:600}
+.calc-table td.val{color:var(--lime);font-weight:700;text-align:right}
+.calc-table td.val2{color:#22d3ee;font-weight:700;text-align:right}
+.ok{color:var(--lime);font-weight:800}
+.mid{color:#22d3ee;font-weight:800}
+
+.formula{background:var(--bg3);border:1px solid rgba(200,245,62,.2);border-radius:var(--radius);padding:1.1rem 1.4rem;margin:1.1rem 0;text-align:center}
+.formula .f-label{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);font-weight:800;margin-bottom:.4rem}
+.formula .f-body{font-size:.95rem;font-weight:800;color:var(--lime)}
+
+.info-box{background:rgba(200,245,62,.05);border:1px solid rgba(200,245,62,.15);border-left:4px solid var(--lime);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+.info-box.purple{background:rgba(124,58,237,.08);border-color:rgba(124,58,237,.2);border-left-color:var(--purple-mid)}
+.info-box.blue{background:rgba(6,182,212,.07);border-color:rgba(6,182,212,.2);border-left-color:#22d3ee}
+.info-box-title{font-size:.8rem;font-weight:800;color:var(--lime);margin-bottom:.4rem}
+.info-box.purple .info-box-title{color:var(--purple-mid)}
+.info-box.blue .info-box-title{color:#22d3ee}
+.info-box p{font-size:.85rem;color:var(--text-muted);margin-bottom:.3rem}
+.info-box p:last-child{margin-bottom:0}
+
+.verdict{background:linear-gradient(135deg,rgba(200,245,62,.08),rgba(124,58,237,.08));border:1px solid rgba(200,245,62,.25);border-radius:var(--radius-lg);padding:1.6rem;margin:1.3rem 0}
+.verdict .v-title{font-size:.72rem;text-transform:uppercase;letter-spacing:2px;font-weight:800;color:var(--lime);margin-bottom:.5rem}
+.verdict p{font-size:.92rem;color:var(--text);line-height:1.85;margin:0}
+
+.faq{margin-top:.6rem}
+.faq details{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:rgba(200,245,62,.3)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;font-size:.9rem;font-weight:700;color:var(--text)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.2rem;font-weight:400;color:var(--lime);transition:transform .2s;flex-shrink:0}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-a{padding:0 1.25rem 1.1rem;font-size:.86rem;color:var(--text-muted);line-height:1.85}
+
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.rel-card{display:block;background:linear-gradient(160deg,rgba(124,58,237,.1),rgba(255,255,255,.02));border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;text-decoration:none;transition:transform .2s,border-color .2s}
+.rel-card:hover{transform:translateY(-3px);border-color:rgba(200,245,62,.35)}
+.rel-card .rc-tag{font-size:.62rem;font-weight:800;color:var(--purple-mid);text-transform:uppercase;letter-spacing:1px}
+.rel-card .rc-title{font-size:.88rem;font-weight:800;color:var(--text);margin:.35rem 0 .3rem;line-height:1.4}
+.rel-card .rc-more{font-size:.74rem;color:var(--lime);font-weight:700}
+
+.article-cta{margin-top:1.5rem;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(124,58,237,.16),rgba(200,245,62,.06));border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center}
+.article-cta h3{font-size:1.15rem;font-weight:800;margin-bottom:.4rem}
+.article-cta p{font-size:.88rem;color:var(--text-muted);margin-bottom:1rem}
+.btn-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--lime);color:#0d0d14;font-size:.88rem;font-weight:800;padding:.75rem 1.6rem;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;box-shadow:0 8px 24px rgba(200,245,62,.25)}
+.btn-cta:hover{background:var(--lime-dark);transform:translateY(-2px)}
+
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.75rem;color:var(--text-dim);margin-top:2.5rem}
+
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(25px);transition:opacity .6s ease,transform .6s ease}
+  .revealed{opacity:1;transform:none}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .main-nav{padding:.9rem 1.25rem}
+  .art-hero{padding:7rem 1.25rem 2rem}
+  .art-body{padding:0 1.25rem}
+  .art-section{padding:1.5rem}
+  .vs-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="pita-gangguan" style="position:relative;z-index:2147483000;background:#8a1c12;color:#fff;font:600 14px/1.45 system-ui,Segoe UI,Arial,sans-serif;text-align:center;padding:9px 14px">Sedang ada gangguan pada layanan aplikasi. <a href="https://status.posretailsystem.com" style="color:#fff;text-decoration:underline">Lihat info terbaru</a></div>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="main-nav" role="navigation" aria-label="Navigasi utama">
+  <div style="display:flex;align-items:center;gap:1rem">
+    <a href="/" class="nav-logo" aria-label="PRS Retail System - Beranda">
+      <img src="/assets/img/logo_prs.png" alt="Logo PRS Retail System" width="36" height="36" loading="eager">
+      <div class="nav-logo-text">
+        <strong><span class="prs-r">PRS</span><span class="prs-w">RETAIL</span></strong>
+        <span>Your Chain Store System</span>
+      </div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="/fitur.html">Fitur</a></li>
+    <li><a href="/#produk">Produk</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/artikel.html" style="color:var(--lime)">Artikel</a></li>
+    <li><a href="/#kontak">Kontak</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/aplikasi-tidak-tersedia.html" class="btn-login">&#x2386; Masuk Aplikasi</a>
+    <a href="/#kontak" class="nav-cta">Coba Gratis</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header class="art-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Beranda</a><span class="sep">›</span><a href="/artikel.html">Artikel Edukasi</a><span class="sep">›</span><span aria-current="page" style="color:var(--lime)">FIFO vs Moving Average</span>
+  </nav>
+  <div class="art-tagrow">
+    <span class="article-tag">Akuntansi Retail</span>
+    <span class="article-tag t">PSAK 14</span>
+  </div>
+  <h1><span class="accent">FIFO vs Moving Average</span>: Metode HPP Mana yang Tepat untuk Bisnis Retail Anda?</h1>
+  <p class="desc">Dua metode ini sama-sama diizinkan PSAK 14, tapi menghasilkan angka laba yang berbeda dan beban operasional yang jauh berbeda. Artikel ini membandingkan keduanya dengan satu contoh kasus bernomor — sampai Anda bisa memutuskan sendiri.</p>
+  <div class="art-meta">
+    <span>Diperbarui: <b>6 Agustus 2026</b></span>
+    <span>Waktu baca: <b>8 menit</b></span>
+    <span>Oleh: <b>Tim PRS Retail System</b></span>
+  </div>
+</header>
+
+<!-- TOC -->
+<nav class="toc" aria-label="Daftar isi">
+  <a href="#definisi">Definisi Singkat</a>
+  <a href="#contoh">Contoh Angka Nyata</a>
+  <a href="#dampak">Dampak ke Laba</a>
+  <a href="#tabel">Tabel Perbandingan</a>
+  <a href="#pilih">Kapan Pilih yang Mana</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<main class="art-body">
+
+<section class="art-section reveal" id="definisi">
+  <h2>Dua Metode, Dua <span class="accent">Cara Berpikir</span></h2>
+  <p>PSAK 14 (Persediaan) mengizinkan dua metode alokasi biaya persediaan: <strong>FIFO</strong> dan <strong>Weighted Average</strong> (rata-rata tertimbang, dalam praktik sistem disebut Moving Average Cost). Metode LIFO <strong>tidak diizinkan</strong>. Keduanya sah — tapi filosofinya berbeda:</p>
+
+  <div class="vs-grid">
+    <div class="vs-card fifo">
+      <div class="vs-name">FIFO</div>
+      <div class="vs-sub">First In, First Out — "yang masuk duluan, keluar duluan"</div>
+      <ul>
+        <li>HPP penjualan memakai harga beli <strong>batch terlama</strong> yang masih ada</li>
+        <li>Sistem harus melacak <strong>harga per batch</strong> penerimaan</li>
+        <li>Nilai persediaan akhir mencerminkan harga beli terbaru</li>
+        <li>Cocok dengan alur fisik barang ber-expired (yang lama dijual dulu)</li>
+      </ul>
+    </div>
+    <div class="vs-card mac">
+      <div class="vs-name">Moving Average</div>
+      <div class="vs-sub">Rata-rata tertimbang yang dihitung ulang setiap barang masuk</div>
+      <ul>
+        <li>Satu nilai <strong>HPP per item</strong>, selalu ter-update otomatis</li>
+        <li>Tidak perlu pelacakan batch — praktis untuk ribuan SKU</li>
+        <li>Fluktuasi harga supplier <strong>diratakan</strong>, margin stabil</li>
+        <li>Mudah diotomasi penuh di sistem POS &amp; backoffice</li>
+      </ul>
+    </div>
+  </div>
+  <div class="formula">
+    <div class="f-label">Rumus Moving Average Cost</div>
+    <div class="f-body">HPP Baru = (Nilai Stok Lama + Nilai Barang Masuk) ÷ (Qty Lama + Qty Masuk)</div>
+  </div>
+  <p>Penting dipahami: FIFO sebagai metode <em>akuntansi</em> tidak sama dengan FIFO sebagai <em>praktik fisik</em> menata rak. Anda tetap boleh (dan sebaiknya) menjual fisik barang yang lama lebih dulu, meskipun pembukuan memakai Moving Average.</p>
+</section>
+
+<section class="art-section reveal" id="contoh">
+  <h2>Contoh Kasus: <span class="accent">Angka yang Sama, Hasil Berbeda</span></h2>
+  <p>Toko Anda menjual minyak goreng 1L. Transaksi bulan ini:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Tanggal</th><th>Transaksi</th><th>Qty</th><th>Harga Beli/Unit</th></tr></thead>
+    <tbody>
+      <tr><td>1 Agu</td><td class="label">Saldo awal</td><td>100 pcs</td><td>Rp 14.000</td></tr>
+      <tr><td>10 Agu</td><td class="label">Pembelian batch 2</td><td>100 pcs</td><td>Rp 16.000</td></tr>
+      <tr><td>15 Agu</td><td class="label">Penjualan</td><td>120 pcs</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Perhitungan FIFO</h3>
+  <p>120 pcs yang terjual dianggap berasal dari: 100 pcs batch lama (Rp 14.000) + 20 pcs batch baru (Rp 16.000).</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">HPP penjualan</td><td>(100 × 14.000) + (20 × 16.000)</td><td class="val2">Rp 1.720.000</td></tr>
+      <tr><td class="label">HPP per unit efektif</td><td>1.720.000 ÷ 120</td><td class="val2">Rp 14.333</td></tr>
+      <tr><td class="label">Nilai stok akhir (80 pcs)</td><td>80 × 16.000</td><td class="val2">Rp 1.280.000</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Perhitungan Moving Average</h3>
+  <p>Saat batch 2 masuk tanggal 10 Agustus, HPP dihitung ulang: (100×14.000 + 100×16.000) ÷ 200 = <strong>Rp 15.000</strong>.</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">HPP penjualan</td><td>120 × 15.000</td><td class="val">Rp 1.800.000</td></tr>
+      <tr><td class="label">HPP per unit</td><td>satu angka untuk semua penjualan</td><td class="val">Rp 15.000</td></tr>
+      <tr><td class="label">Nilai stok akhir (80 pcs)</td><td>80 × 15.000</td><td class="val">Rp 1.200.000</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="info-box blue">
+    <div class="info-box-title">Perhatikan</div>
+    <p>Total nilai (HPP + stok akhir) sama-sama Rp 3.000.000 di kedua metode — yang berbeda hanyalah <strong>pembagian antara "beban periode ini" dan "aset yang tersisa"</strong>. Itulah kenapa pilihan metode memengaruhi laba per periode, bukan total kekayaan.</p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="dampak">
+  <h2>Dampak ke <span class="accent">Laba &amp; Operasional</span></h2>
+  <p>Dengan harga jual Rp 18.000/pcs, penjualan 120 pcs = Rp 2.160.000. Maka laba kotornya:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Ukuran</th><th>FIFO</th><th>Moving Average</th></tr></thead>
+    <tbody>
+      <tr><td class="label">HPP</td><td class="val2">Rp 1.720.000</td><td class="val">Rp 1.800.000</td></tr>
+      <tr><td class="label">Laba kotor</td><td class="val2">Rp 440.000</td><td class="val">Rp 360.000</td></tr>
+      <tr><td class="label">Margin kotor</td><td class="val2">20,4%</td><td class="val">16,7%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Saat harga beli sedang <strong>naik</strong>, FIFO menghasilkan laba tampak lebih besar (karena HPP memakai harga lama yang murah) — enak dilihat, tapi bisa menyesatkan keputusan harga jual: Anda merasa untung 20% padahal untuk membeli stok pengganti sekarang butuh harga baru. Moving Average meratakan kenaikan sehingga margin yang terlihat lebih dekat ke realita penggantian stok.</p>
+  <p>Dari sisi operasional, perbedaannya lebih tegas lagi: pada toko dengan <strong>ribuan SKU</strong> dan puluhan penerimaan per minggu, melacak batch per item untuk FIFO adalah pekerjaan besar yang rawan salah. Moving Average cukup satu angka HPP per item yang di-update otomatis oleh sistem setiap penerimaan barang — tanpa campur tangan manusia sama sekali.</p>
+  <div class="verdict">
+    <div class="v-title">⚡ Kesimpulan Praktis</div>
+    <p>Untuk minimarket, supermarket, dan jaringan toko multi-cabang dengan ribuan SKU: <strong>Moving Average Cost adalah pilihan yang paling praktis dan paling mudah diotomasi</strong> — sesuai PSAK 14, stabil terhadap fluktuasi harga, dan bebas pelacakan batch. FIFO tetap relevan untuk bisnis yang benar-benar mengelola barang per batch (farmasi ketat, barang bernilai tinggi per unit, atau kebutuhan traceability).</p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="tabel">
+  <h2>Tabel Perbandingan <span class="accent">Lengkap</span></h2>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Aspek</th><th>FIFO</th><th>Moving Average</th></tr></thead>
+    <tbody>
+      <tr><td class="label">Diizinkan PSAK 14</td><td class="mid">✓ Ya</td><td class="ok">✓ Ya</td></tr>
+      <tr><td class="label">Pelacakan harga per batch</td><td>Wajib</td><td class="ok">Tidak perlu</td></tr>
+      <tr><td class="label">Jumlah nilai HPP per item</td><td>Banyak (per batch)</td><td class="ok">Satu, selalu ter-update</td></tr>
+      <tr><td class="label">Stabilitas margin saat harga fluktuatif</td><td>Bergejolak per batch</td><td class="ok">Diratakan, stabil</td></tr>
+      <tr><td class="label">Kemudahan otomasi di sistem POS</td><td>Kompleks</td><td class="ok">Sangat mudah, full-otomatis</td></tr>
+      <tr><td class="label">Laba saat harga naik</td><td>Tampak lebih tinggi</td><td>Lebih konservatif &amp; realistis</td></tr>
+      <tr><td class="label">Nilai stok akhir</td><td class="mid">Dekat harga pasar terbaru</td><td>Rata-rata tertimbang</td></tr>
+      <tr><td class="label">Cocok untuk</td><td>Barang per batch / traceability</td><td class="label">Retail volume tinggi, ribuan SKU</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="art-section reveal" id="pilih">
+  <h2>Kapan Memilih <span class="accent">yang Mana?</span></h2>
+  <h3>Pilih Moving Average jika…</h3>
+  <p>Anda mengelola minimarket/supermarket/jaringan toko dengan banyak SKU, penerimaan barang sering, harga supplier naik-turun, dan Anda ingin HPP + jurnal akuntansi berjalan <strong>otomatis penuh tanpa input manual</strong>. Ini konfigurasi standar mayoritas retail modern di Indonesia.</p>
+  <h3>Pilih FIFO jika…</h3>
+  <p>Bisnis Anda benar-benar mengelola persediaan per batch — misalnya farmasi dengan aturan ketat, barang bernilai tinggi per unit yang dibeli per lot, atau kebutuhan penelusuran batch untuk recall produk. Konsekuensinya: sistem dan disiplin pencatatan harus sanggup melacak batch dengan benar.</p>
+  <div class="info-box purple">
+    <div class="info-box-title">Catatan penting</div>
+    <p>Metode yang dipilih harus <strong>konsisten antar periode</strong>. Mengganti metode akuntansi persediaan memerlukan justifikasi dan pengungkapan di laporan keuangan — konsultasikan dengan akuntan Anda. Artikel ini adalah edukasi umum, bukan nasihat akuntansi untuk kasus spesifik.</p>
+  </div>
+  <p>Ingin memahami mekanisme perhitungannya lebih dalam? Baca panduan kami: <a href="/artikel.html#hpp">Cara Menghitung HPP dengan Moving Average Cost</a> dan <a href="/artikel.html#psak14">Memahami PSAK 14</a>.</p>
+  <div class="article-cta">
+    <h3>HPP otomatis tanpa hitung manual?</h3>
+    <p>PRS Retail System menghitung Moving Average Cost otomatis di setiap penerimaan barang, lengkap dengan jurnal akuntansi PSAK 14 di setiap transaksi — dari kasir sampai buku besar persediaan.</p>
+    <a href="/#kontak" class="btn-cta">Lihat Demo Akuntansi Otomatis →</a>
+  </div>
+</section>
+
+<section class="art-section reveal" id="faq">
+  <h2>Pertanyaan yang <span class="accent">Sering Diajukan</span></h2>
+  <div class="faq">
+    <details>
+      <summary>Apa perbedaan utama FIFO dan Moving Average?</summary>
+      <div class="faq-a">FIFO membebankan HPP memakai harga beli batch terlama dan mengharuskan pelacakan harga per batch. Moving Average menghitung ulang satu HPP rata-rata tertimbang setiap ada barang masuk — satu angka per item, selalu ter-update, tanpa pelacakan batch.</div>
+    </details>
+    <details>
+      <summary>Metode mana yang diizinkan PSAK 14?</summary>
+      <div class="faq-a">Keduanya diizinkan: FIFO dan Weighted Average (Moving Average). Yang tidak diizinkan PSAK 14 adalah LIFO. Pilihan metode harus diterapkan konsisten antar periode.</div>
+    </details>
+    <details>
+      <summary>Mana yang lebih cocok untuk minimarket dan toko retail?</summary>
+      <div class="faq-a">Untuk retail bervolume tinggi dengan ribuan SKU, Moving Average umumnya lebih praktis: tanpa pelacakan batch, margin stabil, dan bisa diotomasi penuh oleh sistem POS. FIFO lebih relevan bila bisnis memang mengelola barang per batch.</div>
+    </details>
+    <details>
+      <summary>Apakah hasil laba kedua metode berbeda?</summary>
+      <div class="faq-a">Bisa berbeda per periode saat harga beli berubah. Saat harga naik, FIFO menampilkan laba lebih besar (HPP memakai harga lama); Moving Average lebih konservatif karena meratakan kenaikan. Total jangka panjangnya menyatu, tapi angka per bulan bisa berbeda signifikan.</div>
+    </details>
+    <details>
+      <summary>Bolehkah ganti metode di tengah jalan?</summary>
+      <div class="faq-a">Tidak boleh sembarangan. Perubahan metode akuntansi persediaan memerlukan justifikasi, penerapan konsisten, dan pengungkapan dalam laporan keuangan. Diskusikan dengan akuntan sebelum memutuskan.</div>
+    </details>
+  </div>
+</section>
+
+<section class="art-section reveal">
+  <h2>Artikel <span class="accent">Terkait</span></h2>
+  <div class="related">
+    <a class="rel-card" href="/artikel/aplikasi-kasir-multi-cabang.html"><span class="rc-tag">Tips Bisnis</span><div class="rc-title">Panduan Memilih Aplikasi Kasir Multi-Cabang (2026)</div><span class="rc-more">Baca artikel →</span></a>
+    <a class="rel-card" href="/artikel/margin-vs-markup-toko-retail.html"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">Margin vs Markup: Beda Rumus, Beda Harga Jual</div><span class="rc-more">Baca artikel &rarr;</span></a>
+    <a class="rel-card" href="/artikel/cara-mengatasi-selisih-stok.html"><span class="rc-tag">Operasional Toko</span><div class="rc-title">Selisih Stok Terus? Ini 7 Penyebab &amp; Solusinya</div><span class="rc-more">Baca artikel →</span></a>
+    <a class="rel-card" href="/artikel.html#hpp"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">Cara Menghitung HPP dengan Moving Average Cost</div><span class="rc-more">Baca artikel →</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 PRS Retail System — CV. POS RETAIL SOLUSINDO. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('readProgress');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,p=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+    bar.style.width=p+'%';
+  },{passive:true});
+})();
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var io=new IntersectionObserver(function(ee){ee.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');io.unobserve(e.target)}})},{threshold:0.05});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>

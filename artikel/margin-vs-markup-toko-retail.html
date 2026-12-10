@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="id" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══ PRIMARY SEO ═══ -->
+<title>Margin vs Markup: Beda & Cara Hitung | PRS</title>
+<meta name="description" content="Beda margin dan markup di toko retail: rumus, tabel konversi, contoh angka, dan cara menetapkan harga jual dari target margin tanpa salah hitung.">
+<meta name="keywords" content="margin vs markup, cara menghitung margin, rumus markup, margin toko retail, menentukan harga jual, laba kotor retail, markup on cost, gross margin">
+<meta name="author" content="PRS – Point of Retail System">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://posretail.id/artikel/margin-vs-markup-toko-retail.html">
+
+<!-- ═══ OPEN GRAPH ═══ -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://posretail.id/artikel/margin-vs-markup-toko-retail.html">
+<meta property="og:title" content="Margin vs Markup: Beda Rumus, Beda Harga Jual, Beda Untung">
+<meta property="og:description" content="Margin dan markup memakai pembagi yang berbeda. Tertukar sedikit saja, harga jual Anda meleset dan untungnya menguap.">
+<meta property="og:image" content="https://posretail.id/assets/og-artikel.jpg">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="PRS Retail System">
+<meta property="article:published_time" content="2026-08-18">
+<meta property="article:modified_time" content="2026-08-18">
+<meta property="article:section" content="Akuntansi Retail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Margin vs Markup">
+<meta name="twitter:description" content="Margin dan markup memakai pembagi yang berbeda. Tertukar sedikit saja, harga jual Anda meleset dan untungnya menguap.">
+<meta name="twitter:image" content="https://posretail.id/assets/og-artikel.jpg">
+
+<!-- ═══ SCHEMA.ORG ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Margin vs Markup",
+      "url": "https://posretail.id/artikel/margin-vs-markup-toko-retail.html",
+      "isPartOf": { "@type": "WebSite", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "breadcrumb": { "@id": "#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://posretail.id/" },
+        { "@type": "ListItem", "position": 2, "name": "Artikel Edukasi", "item": "https://posretail.id/artikel.html" },
+        { "@type": "ListItem", "position": 3, "name": "Margin vs Markup", "item": "https://posretail.id/artikel/margin-vs-markup-toko-retail.html" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Margin vs Markup: Beda Rumus, Beda Harga Jual, Beda Untung",
+      "description": "Penjelasan perbedaan margin dan markup untuk toko retail: rumus masing-masing, contoh perhitungan bernomor, tabel konversi markup ke margin, dan cara menetapkan harga jual dari target margin.",
+      "author": { "@type": "Organization", "name": "PRS Retail System", "url": "https://posretail.id/" },
+      "publisher": { "@type": "Organization", "name": "PRS Retail System", "logo": { "@type": "ImageObject", "url": "https://posretail.id/assets/img/logo_prs.png" } },
+      "datePublished": "2026-08-18",
+      "dateModified": "2026-08-18",
+      "inLanguage": "id-ID",
+      "mainEntityOfPage": "https://posretail.id/artikel/margin-vs-markup-toko-retail.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa perbedaan margin dan markup?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Keduanya mengukur keuntungan yang sama dalam rupiah, tetapi memakai pembagi berbeda. Margin membagi keuntungan dengan harga jual, markup membagi keuntungan dengan HPP. Karena harga jual selalu lebih besar dari HPP, angka markup selalu lebih besar daripada margin untuk keuntungan yang sama." }
+        },
+        {
+          "@type": "Question",
+          "name": "Markup 25% setara margin berapa persen?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Markup 25% setara dengan margin 20%. Contoh: HPP Rp 8.000 dinaikkan 25% menjadi Rp 10.000. Keuntungannya Rp 2.000, dan Rp 2.000 dibagi harga jual Rp 10.000 sama dengan 20%." }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menghitung harga jual dari target margin?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Bagi HPP dengan (1 dikurangi margin target), bukan mengalikannya. Untuk margin 30% dengan HPP Rp 8.000: Rp 8.000 dibagi 0,70 sama dengan Rp 11.429. Mengalikan HPP dengan 1,30 adalah kesalahan umum yang hanya menghasilkan margin 23%." }
+        },
+        {
+          "@type": "Question",
+          "name": "Mana yang sebaiknya dipakai toko retail, margin atau markup?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Keduanya sah, yang penting konsisten. Margin lebih umum dipakai dalam laporan keuangan karena langsung menunjukkan berapa bagian dari omzet yang menjadi laba kotor. Markup lebih intuitif bagi buyer saat menetapkan harga dari modal. Pilih satu sebagai rumus resmi dan pastikan semua menu memakainya." }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah PPN harus dipotong sebelum menghitung margin?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yang penting adalah satu kebijakan untuk seluruh sistem. Kalau satu menu memotong PPN dan menu lain tidak, satu barang yang sama akan menampilkan dua angka margin berbeda. Tetapkan satu kebijakan, tulis definisinya, dan pastikan semua laporan mengikutinya." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --lime:#c8f53e;--lime-dark:#a8d92e;--purple:#7c3aed;--purple-mid:#9f67f7;--teal:#06b6d4;
+  --bg:#0d0d14;--bg2:#13131f;--bg3:#1a1a2e;
+  --text:#f1f5f9;--text-muted:#94a3b8;--text-dim:#64748b;
+  --border:rgba(255,255,255,0.08);--radius:12px;--radius-lg:20px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.read-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--lime),var(--purple-mid));width:0;z-index:200;transition:width .1s linear}
+.main-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;background:rgba(13,13,20,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.nav-logo img{height:36px;width:auto}
+.nav-logo-text{display:flex;flex-direction:column;line-height:1}
+.nav-logo-text strong{font-size:1rem;font-weight:800;letter-spacing:-.01em}
+.nav-logo-text strong .prs-r{color:#e85d5d}
+.nav-logo-text strong .prs-w{color:#f1f5f9}
+.nav-logo-text span{font-size:.65rem;color:var(--text-dim);font-weight:500;letter-spacing:.5px}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{background:var(--lime);color:#0d0d14;font-size:.82rem;font-weight:700;padding:.55rem 1.25rem;border-radius:8px;text-decoration:none;transition:background .2s,transform .1s}
+.nav-cta:hover{background:var(--lime-dark);transform:translateY(-1px)}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.btn-login{display:inline-flex;align-items:center;gap:.4rem;background:transparent;color:var(--text-muted);font-size:.82rem;font-weight:600;padding:.5rem 1.1rem;border-radius:20px;border:1px solid rgba(255,255,255,.2);text-decoration:none;transition:border-color .2s,color .2s}
+.btn-login:hover{border-color:rgba(255,255,255,.4);color:var(--text)}
+.art-hero{position:relative;padding:8rem 2rem 3rem;max-width:860px;margin:0 auto;text-align:center}
+.art-hero::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:640px;height:420px;background:radial-gradient(ellipse,rgba(6,182,212,.18),transparent 65%);pointer-events:none}
+.art-hero::after{content:'';position:absolute;top:-40px;right:15%;width:340px;height:280px;background:radial-gradient(ellipse,rgba(200,245,62,.10),transparent 70%);pointer-events:none}
+.breadcrumb{display:flex;align-items:center;justify-content:center;gap:.5rem;font-size:.78rem;color:var(--text-dim);margin-bottom:1.5rem;position:relative;flex-wrap:wrap}
+.breadcrumb a{color:var(--text-dim);text-decoration:none;transition:color .15s}
+.breadcrumb a:hover{color:var(--lime)}
+.breadcrumb .sep{opacity:.4}
+.art-tagrow{display:flex;justify-content:center;gap:.5rem;margin-bottom:1.2rem;position:relative;flex-wrap:wrap}
+.article-tag{background:rgba(200,245,62,.08);border:1px solid rgba(200,245,62,.2);color:var(--lime);padding:.2rem .7rem;border-radius:20px;font-weight:700;font-size:.68rem}
+.article-tag.t{background:rgba(6,182,212,.1);border-color:rgba(6,182,212,.3);color:#22d3ee}
+.art-hero h1{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;line-height:1.18;margin-bottom:1.1rem;position:relative}
+.art-hero h1 .accent{background:linear-gradient(90deg,var(--lime),#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.art-hero .desc{font-size:1rem;color:var(--text-muted);line-height:1.85;max-width:640px;margin:0 auto;position:relative}
+.art-meta{display:flex;justify-content:center;gap:1.4rem;margin-top:1.4rem;font-size:.75rem;color:var(--text-dim);position:relative;flex-wrap:wrap}
+.art-meta b{color:var(--text-muted);font-weight:600}
+.toc{max-width:860px;margin:1.6rem auto 0;padding:0 2rem;display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.toc a{font-size:.74rem;font-weight:600;color:var(--text-muted);text-decoration:none;border:1px solid var(--border);background:var(--bg2);padding:.4rem .85rem;border-radius:20px;transition:all .15s}
+.toc a:hover{color:var(--lime);border-color:rgba(200,245,62,.35);transform:translateY(-1px)}
+.art-body{max-width:860px;margin:2.5rem auto 0;padding:0 2rem}
+.art-section{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-bottom:1.75rem;scroll-margin-top:90px;transition:border-color .3s}
+.art-section:hover{border-color:rgba(200,245,62,.15)}
+.art-section h2{font-size:1.45rem;font-weight:800;line-height:1.3;margin-bottom:1rem}
+.art-section h2 .accent{color:var(--lime)}
+.art-section h3{font-size:1.05rem;font-weight:800;color:var(--text);margin:1.6rem 0 .55rem}
+.art-section p{font-size:.92rem;color:var(--text-muted);line-height:1.9;margin-bottom:.8rem}
+.art-section strong{color:var(--text);font-weight:700}
+.art-section a{color:var(--lime);text-decoration:none}
+.art-section a:hover{text-decoration:underline}
+
+/* VS panel */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.vs-card{border-radius:var(--radius-lg);padding:1.6rem;border:1px solid var(--border)}
+.vs-card.fifo{background:linear-gradient(160deg,rgba(6,182,212,.12),rgba(255,255,255,.02))}
+.vs-card.mac{background:linear-gradient(160deg,rgba(200,245,62,.10),rgba(255,255,255,.02))}
+.vs-card .vs-name{font-size:1.05rem;font-weight:800;margin-bottom:.2rem}
+.vs-card.fifo .vs-name{color:#22d3ee}
+.vs-card.mac .vs-name{color:var(--lime)}
+.vs-card .vs-sub{font-size:.72rem;color:var(--text-dim);margin-bottom:.8rem}
+.vs-card ul{list-style:none}
+.vs-card li{font-size:.82rem;color:var(--text-muted);padding:.3rem 0 .3rem 1.3rem;position:relative;line-height:1.6}
+.vs-card li::before{content:'▸';position:absolute;left:.2rem;color:var(--text-dim)}
+.vs-badge{position:relative;text-align:center;margin:-.4rem 0}
+.vs-badge span{display:inline-block;background:var(--bg3);border:1px solid var(--border);color:var(--text-dim);font-weight:800;font-size:.72rem;padding:.3rem .8rem;border-radius:20px;letter-spacing:2px}
+
+.tbl-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid var(--border);border-radius:var(--radius)}
+.calc-table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:560px}
+.calc-table th{text-align:left;padding:.7rem .85rem;background:rgba(6,182,212,.10);border-bottom:1px solid var(--border);color:var(--text);font-size:.72rem;text-transform:uppercase;letter-spacing:.5px;font-weight:800}
+.calc-table td{padding:.65rem .85rem;border-bottom:1px solid rgba(255,255,255,.04);color:var(--text-muted)}
+.calc-table tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+.calc-table tr:hover td{background:rgba(200,245,62,.04)}
+.calc-table td.label{color:var(--text);font-weight:600}
+.calc-table td.val{color:var(--lime);font-weight:700;text-align:right}
+.calc-table td.val2{color:#22d3ee;font-weight:700;text-align:right}
+.ok{color:var(--lime);font-weight:800}
+.mid{color:#22d3ee;font-weight:800}
+
+.formula{background:var(--bg3);border:1px solid rgba(200,245,62,.2);border-radius:var(--radius);padding:1.1rem 1.4rem;margin:1.1rem 0;text-align:center}
+.formula .f-label{font-size:.68rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-dim);font-weight:800;margin-bottom:.4rem}
+.formula .f-body{font-size:.95rem;font-weight:800;color:var(--lime)}
+
+.info-box{background:rgba(200,245,62,.05);border:1px solid rgba(200,245,62,.15);border-left:4px solid var(--lime);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:1.25rem 0}
+.info-box.purple{background:rgba(124,58,237,.08);border-color:rgba(124,58,237,.2);border-left-color:var(--purple-mid)}
+.info-box.blue{background:rgba(6,182,212,.07);border-color:rgba(6,182,212,.2);border-left-color:#22d3ee}
+.info-box-title{font-size:.8rem;font-weight:800;color:var(--lime);margin-bottom:.4rem}
+.info-box.purple .info-box-title{color:var(--purple-mid)}
+.info-box.blue .info-box-title{color:#22d3ee}
+.info-box p{font-size:.85rem;color:var(--text-muted);margin-bottom:.3rem}
+.info-box p:last-child{margin-bottom:0}
+
+.verdict{background:linear-gradient(135deg,rgba(200,245,62,.08),rgba(124,58,237,.08));border:1px solid rgba(200,245,62,.25);border-radius:var(--radius-lg);padding:1.6rem;margin:1.3rem 0}
+.verdict .v-title{font-size:.72rem;text-transform:uppercase;letter-spacing:2px;font-weight:800;color:var(--lime);margin-bottom:.5rem}
+.verdict p{font-size:.92rem;color:var(--text);line-height:1.85;margin:0}
+
+.faq{margin-top:.6rem}
+.faq details{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:rgba(200,245,62,.3)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;font-size:.9rem;font-weight:700;color:var(--text)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:1.2rem;font-weight:400;color:var(--lime);transition:transform .2s;flex-shrink:0}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-a{padding:0 1.25rem 1.1rem;font-size:.86rem;color:var(--text-muted);line-height:1.85}
+
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1rem}
+.rel-card{display:block;background:linear-gradient(160deg,rgba(124,58,237,.1),rgba(255,255,255,.02));border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;text-decoration:none;transition:transform .2s,border-color .2s}
+.rel-card:hover{transform:translateY(-3px);border-color:rgba(200,245,62,.35)}
+.rel-card .rc-tag{font-size:.62rem;font-weight:800;color:var(--purple-mid);text-transform:uppercase;letter-spacing:1px}
+.rel-card .rc-title{font-size:.88rem;font-weight:800;color:var(--text);margin:.35rem 0 .3rem;line-height:1.4}
+.rel-card .rc-more{font-size:.74rem;color:var(--lime);font-weight:700}
+
+.article-cta{margin-top:1.5rem;padding:2rem 1.5rem;background:linear-gradient(135deg,rgba(124,58,237,.16),rgba(200,245,62,.06));border:1px solid var(--border);border-radius:var(--radius-lg);text-align:center}
+.article-cta h3{font-size:1.15rem;font-weight:800;margin-bottom:.4rem}
+.article-cta p{font-size:.88rem;color:var(--text-muted);margin-bottom:1rem}
+.btn-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--lime);color:#0d0d14;font-size:.88rem;font-weight:800;padding:.75rem 1.6rem;border-radius:10px;text-decoration:none;transition:background .2s,transform .15s;box-shadow:0 8px 24px rgba(200,245,62,.25)}
+.btn-cta:hover{background:var(--lime-dark);transform:translateY(-2px)}
+
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:.75rem;color:var(--text-dim);margin-top:2.5rem}
+
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(25px);transition:opacity .6s ease,transform .6s ease}
+  .revealed{opacity:1;transform:none}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .main-nav{padding:.9rem 1.25rem}
+  .art-hero{padding:7rem 1.25rem 2rem}
+  .art-body{padding:0 1.25rem}
+  .art-section{padding:1.5rem}
+  .vs-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="pita-gangguan" style="position:relative;z-index:2147483000;background:#8a1c12;color:#fff;font:600 14px/1.45 system-ui,Segoe UI,Arial,sans-serif;text-align:center;padding:9px 14px">Sedang ada gangguan pada layanan aplikasi. <a href="https://status.posretailsystem.com" style="color:#fff;text-decoration:underline">Lihat info terbaru</a></div>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="main-nav" role="navigation" aria-label="Navigasi utama">
+  <div style="display:flex;align-items:center;gap:1rem">
+    <a href="/" class="nav-logo" aria-label="PRS Retail System - Beranda">
+      <img src="/assets/img/logo_prs.png" alt="Logo PRS Retail System" width="36" height="36" loading="eager">
+      <div class="nav-logo-text">
+        <strong><span class="prs-r">PRS</span><span class="prs-w">RETAIL</span></strong>
+        <span>Your Chain Store System</span>
+      </div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="/fitur.html">Fitur</a></li>
+    <li><a href="/#produk">Produk</a></li>
+    <li><a href="/#faq">FAQ</a></li>
+    <li><a href="/artikel.html" style="color:var(--lime)">Artikel</a></li>
+    <li><a href="/#kontak">Kontak</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/aplikasi-tidak-tersedia.html" class="btn-login">&#x2386; Masuk Aplikasi</a>
+    <a href="/#kontak" class="nav-cta">Coba Gratis</a>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header class="art-hero">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Beranda</a><span class="sep">›</span><a href="/artikel.html">Artikel Edukasi</a><span class="sep">›</span><span aria-current="page" style="color:var(--lime)">Margin vs Markup</span>
+  </nav>
+  <div class="art-tagrow">
+    <span class="article-tag">Akuntansi Retail</span>
+    <span class="article-tag t">Penetapan Harga</span>
+  </div>
+  <h1><span class="accent">Margin vs Markup</span>: Beda Rumus, Beda Harga Jual</h1>
+  <p class="desc">Dua istilah ini dipakai bergantian dalam percakapan sehari-hari seolah artinya sama. Padahal rumusnya memakai pembagi yang berbeda, dan tertukar sedikit saja membuat harga jual Anda meleset — biasanya ke arah yang merugikan. Artikel ini menjelaskan bedanya dengan angka, lengkap dengan tabel konversi yang bisa langsung dipakai.</p>
+  <div class="art-meta">
+    <span>Diperbarui: <b>18 Agustus 2026</b></span>
+    <span>Waktu baca: <b>6 menit</b></span>
+    <span>Oleh: <b>Tim PRS Retail System</b></span>
+  </div>
+</header>
+
+<!-- TOC -->
+<nav class="toc" aria-label="Daftar isi">
+  <a href="#rumus">Dua Rumus</a>
+  <a href="#contoh">Contoh Angka</a>
+  <a href="#konversi">Tabel Konversi</a>
+  <a href="#konsisten">Satu Rumus Saja</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<main class="art-body">
+
+<section class="art-section reveal" id="ringkas">
+  <div class="info-box blue">
+    <div class="info-box-title">Jawaban singkat</div>
+    <p>Bedanya ada pada <strong>pembagi</strong>. <strong>Margin</strong> membagi keuntungan dengan <em>harga jual</em>: <code>(Harga Jual − HPP) ÷ Harga Jual</code>. <strong>Markup</strong> membagi keuntungan dengan <em>HPP</em>: <code>(Harga Jual − HPP) ÷ HPP</code>. Karena harga jual selalu lebih besar dari HPP, <strong>markup selalu menghasilkan persentase yang lebih besar daripada margin</strong> untuk keuntungan rupiah yang sama. Markup 25% hanya setara margin 20%.</p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="rumus">
+  <h2>Apa Beda <span class="accent">Rumus Margin dan Markup</span>?</h2>
+  <p>Keduanya mengukur keuntungan yang <strong>sama persis dalam rupiah</strong>. Yang berbeda hanyalah terhadap apa keuntungan itu dibandingkan.</p>
+  <div class="formula">
+    <div class="f-label">Rumus Margin (terhadap harga jual)</div>
+    <div class="f-body">Margin % = (Harga Jual − HPP) ÷ Harga Jual × 100</div>
+  </div>
+  <div class="formula">
+    <div class="f-label">Rumus Markup (terhadap HPP)</div>
+    <div class="f-body">Markup % = (Harga Jual − HPP) ÷ HPP × 100</div>
+  </div>
+  <p>Karena harga jual selalu lebih besar daripada HPP, pembagi markup selalu lebih kecil. Akibatnya <strong>angka markup selalu terlihat lebih besar</strong> — dan di sinilah salah paham bermula.</p>
+  <div class="info-box blue">
+    <div class="info-box-title">Cara mengingatnya</div>
+    <p><strong>Margin</strong> menjawab: <em>"dari setiap rupiah yang masuk ke kasir, berapa yang jadi untung?"</em><br>
+    <strong>Markup</strong> menjawab: <em>"dari modal yang saya keluarkan, berapa persen saya naikkan?"</em></p>
+  </div>
+</section>
+
+<section class="art-section reveal" id="contoh">
+  <h2>Contoh dengan <span class="accent">Angka yang Sama</span></h2>
+  <p>Angka berikut adalah <strong>contoh ilustrasi</strong>. Sebuah barang dibeli Rp 8.000 dan dijual Rp 10.000:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">HPP</td><td>modal per unit</td><td class="val2">Rp 8.000</td></tr>
+      <tr><td class="label">Harga jual</td><td>harga di rak</td><td class="val2">Rp 10.000</td></tr>
+      <tr><td class="label">Untung</td><td>10.000 − 8.000</td><td class="val2">Rp 2.000</td></tr>
+      <tr><td class="label">Margin</td><td>2.000 ÷ 10.000</td><td class="val">20%</td></tr>
+      <tr><td class="label">Markup</td><td>2.000 ÷ 8.000</td><td class="val">25%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Keuntungannya sama-sama Rp 2.000. Tetapi kalau seseorang berkata "margin saya 25%" padahal yang dia maksud markup, dan Anda memakai angka itu untuk menghitung harga jual dengan rumus margin, hasilnya akan meleset.</p>
+  <h3>Contoh kesalahan yang paling mahal</h3>
+  <p>Anda ingin margin 30% untuk barang ber-HPP Rp 8.000.</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <tbody>
+      <tr><td class="label">Cara yang benar</td><td>8.000 ÷ (1 − 0,30)</td><td class="val">Rp 11.429</td></tr>
+      <tr><td class="label">Cara yang keliru</td><td>8.000 × 1,30</td><td class="val2">Rp 10.400</td></tr>
+      <tr><td class="label">Selisih per unit</td><td>11.429 − 10.400</td><td class="val2">Rp 1.029</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Cara yang keliru menghasilkan margin sesungguhnya hanya 23%, bukan 30%. Untuk satu unit selisihnya terlihat kecil. Untuk ribuan unit per bulan di ratusan SKU, ini menjadi kebocoran yang tidak pernah muncul sebagai kesalahan di laporan mana pun — karena semua angkanya "benar", hanya rumusnya yang tertukar.</p>
+</section>
+
+<section class="art-section reveal" id="konversi">
+  <h2>Tabel Konversi <span class="accent">Markup ke Margin</span></h2>
+  <p>Tempel tabel ini di dekat meja buyer Anda:</p>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Markup</th><th>Margin setara</th><th>Pengali harga jual dari HPP</th></tr></thead>
+    <tbody>
+      <tr><td class="label">10%</td><td>9,1%</td><td>× 1,100</td></tr>
+      <tr><td class="label">15%</td><td>13,0%</td><td>× 1,150</td></tr>
+      <tr><td class="label">20%</td><td>16,7%</td><td>× 1,200</td></tr>
+      <tr><td class="label">25%</td><td>20,0%</td><td>× 1,250</td></tr>
+      <tr><td class="label">30%</td><td>23,1%</td><td>× 1,300</td></tr>
+      <tr><td class="label">50%</td><td>33,3%</td><td>× 1,500</td></tr>
+      <tr><td class="label">100%</td><td>50,0%</td><td>× 2,000</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Dan sebaliknya, kalau yang Anda punya adalah <strong>target margin</strong>:</p>
+  <div class="formula">
+    <div class="f-label">Menetapkan harga jual dari target margin</div>
+    <div class="f-body">Harga Jual = HPP ÷ (1 − Margin Target)</div>
+  </div>
+  <div class="tbl-wrap">
+  <table class="calc-table">
+    <thead><tr><th>Target margin</th><th>Pembagi</th><th>Contoh HPP Rp 8.000</th></tr></thead>
+    <tbody>
+      <tr><td class="label">15%</td><td>÷ 0,85</td><td>Rp 9.412</td></tr>
+      <tr><td class="label">20%</td><td>÷ 0,80</td><td>Rp 10.000</td></tr>
+      <tr><td class="label">25%</td><td>÷ 0,75</td><td>Rp 10.667</td></tr>
+      <tr><td class="label">30%</td><td>÷ 0,70</td><td>Rp 11.429</td></tr>
+      <tr><td class="label">40%</td><td>÷ 0,60</td><td>Rp 13.333</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="art-section reveal" id="konsisten">
+  <h2>Kenapa Sistem Harus Memakai <span class="accent">Satu Rumus Saja</span>?</h2>
+  <p>Masalah terbesar bukan memilih margin atau markup — silakan pilih yang mana pun, asal konsisten. Masalah terbesar adalah ketika <strong>satu sistem memakai dua rumus di menu yang berbeda</strong>.</p>
+  <div class="info-box">
+    <div class="info-box-title">Gejalanya seperti ini</div>
+    <p>Satu barang, satu harga, tetapi Master Barang menampilkan 16,67% sementara editor harga jual menampilkan 20,00%. Keduanya "tidak salah" menurut rumusnya masing-masing — yang satu memakai pembagi harga jual, yang lain memakai pembagi HPP. Tetapi bagi orang yang menetapkan harga, ini berarti dia tidak lagi tahu angka mana yang harus dipercaya.</p>
+  </div>
+  <p>Akibat praktisnya lebih buruk dari sekadar bingung: buyer yang melihat angka margin lebih rendah dari kenyataan akan menaikkan harga barang yang sebenarnya sudah sehat. Barang itu jadi kalah bersaing, penjualannya turun, dan kerugiannya tidak pernah muncul di neraca — ia muncul sebagai omzet yang hilang, yang jauh lebih sulit dilacak.</p>
+  <h3>Bagaimana dengan PPN?</h3>
+  <p>Satu sumber kebingungan lain: apakah PPN dipotong lebih dulu sebelum menghitung margin? Jawabannya harus <strong>satu kebijakan untuk seluruh sistem</strong>. Kalau satu menu memotong PPN dan menu lain tidak, angkanya akan berbeda lagi meski rumus dasarnya sama. Tetapkan satu kebijakan, tulis di dokumen internal, dan pastikan semua laporan mengikutinya.</p>
+  <div class="verdict">
+    <div class="v-title">⚡ Kesimpulan Praktis</div>
+    <p>Margin dan markup sama-sama sah. Yang tidak sah adalah memakai keduanya bergantian tanpa sadar. Tetapkan <strong>satu rumus resmi</strong> untuk seluruh toko, tulis definisinya hitam di atas putih, dan pastikan setiap menu — master barang, editor harga, laporan penjualan, sampai laba rugi — memakai definisi yang sama persis.</p>
+  </div>
+  <div class="article-cta">
+    <h3>Ingin angka margin yang sama di semua menu?</h3>
+    <p>PRS Retail System memakai satu rumus margin tunggal untuk seluruh ekosistem — backoffice, kasir, dan laporan — sehingga tidak ada lagi dua angka untuk satu barang yang sama. Demo gratis dengan data skenario toko Anda.</p>
+    <a href="/#kontak" class="btn-cta">Jadwalkan Demo Gratis →</a>
+  </div>
+</section>
+
+<section class="art-section reveal" id="faq">
+  <h2>Pertanyaan yang <span class="accent">Sering Diajukan</span></h2>
+  <div class="faq">
+    <details>
+      <summary>Apa perbedaan margin dan markup?</summary>
+      <div class="faq-a">Keduanya mengukur keuntungan yang sama dalam rupiah, tetapi memakai pembagi berbeda. Margin membagi keuntungan dengan harga jual, markup membagi keuntungan dengan HPP. Karena harga jual selalu lebih besar dari HPP, angka markup selalu lebih besar daripada margin untuk keuntungan yang sama.</div>
+    </details>
+    <details>
+      <summary>Markup 25% setara margin berapa persen?</summary>
+      <div class="faq-a">Markup 25% setara dengan margin 20%. Contoh: HPP Rp 8.000 dinaikkan 25% menjadi Rp 10.000. Keuntungannya Rp 2.000, dan Rp 2.000 dibagi harga jual Rp 10.000 sama dengan 20%.</div>
+    </details>
+    <details>
+      <summary>Bagaimana cara menghitung harga jual dari target margin?</summary>
+      <div class="faq-a">Bagi HPP dengan (1 dikurangi margin target), bukan mengalikannya. Untuk margin 30% dengan HPP Rp 8.000: Rp 8.000 dibagi 0,70 sama dengan Rp 11.429. Mengalikan HPP dengan 1,30 adalah kesalahan umum yang hanya menghasilkan margin 23%.</div>
+    </details>
+    <details>
+      <summary>Mana yang sebaiknya dipakai toko retail, margin atau markup?</summary>
+      <div class="faq-a">Keduanya sah, yang penting konsisten. Margin lebih umum dipakai dalam laporan keuangan karena langsung menunjukkan berapa bagian dari omzet yang menjadi laba kotor. Markup lebih intuitif bagi buyer saat menetapkan harga dari modal. Pilih satu sebagai rumus resmi dan pastikan semua menu memakainya.</div>
+    </details>
+    <details>
+      <summary>Apakah PPN harus dipotong sebelum menghitung margin?</summary>
+      <div class="faq-a">Yang penting adalah satu kebijakan untuk seluruh sistem. Kalau satu menu memotong PPN dan menu lain tidak, satu barang yang sama akan menampilkan dua angka margin berbeda. Tetapkan satu kebijakan, tulis definisinya, dan pastikan semua laporan mengikutinya.</div>
+    </details>
+  </div>
+</section>
+
+<section class="art-section reveal">
+  <h2>Artikel <span class="accent">Terkait</span></h2>
+  <div class="related">
+    <a class="rel-card" href="/artikel/fifo-vs-moving-average.html"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">FIFO vs Moving Average: Metode HPP Mana yang Tepat?</div><span class="rc-more">Baca artikel &rarr;</span></a>
+    <a class="rel-card" href="/artikel/cara-menghitung-hpp-barang-timbang.html"><span class="rc-tag">Akuntansi Retail</span><div class="rc-title">Cara Menghitung HPP Barang Timbang</div><span class="rc-more">Baca artikel &rarr;</span></a>
+    <a class="rel-card" href="/artikel/auto-replenishment-stok-minimum-maksimum.html"><span class="rc-tag">Inventori</span><div class="rc-title">Cara Menghitung Stok Minimum &amp; Maksimum</div><span class="rc-more">Baca artikel &rarr;</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 PRS Retail System — CV. POS RETAIL SOLUSINDO. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('readProgress');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,p=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+    bar.style.width=p+'%';
+  },{passive:true});
+})();
+(function(){
+  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var io=new IntersectionObserver(function(ee){ee.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');io.unobserve(e.target)}})},{threshold:0.05});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
