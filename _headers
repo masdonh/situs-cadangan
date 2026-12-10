@@ -1,2 +1,5 @@
 https://:project.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
+
+https://siaga.posretailsystem.com/*
+  X-Robots-Tag: noindex

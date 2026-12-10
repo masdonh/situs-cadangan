@@ -1,8 +1,24 @@
 {
   "name": "situs-cadangan",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": true,
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "posretailsystem.com/*",
+      "zone_name": "posretailsystem.com"
+    },
+    {
+      "pattern": "www.posretailsystem.com/*",
+      "zone_name": "posretailsystem.com"
+    },
+    {
+      "pattern": "siaga.posretailsystem.com",
+      "custom_domain": true
+    }
+  ]
 }
